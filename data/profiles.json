@@ -1,1 +1,413 @@
-[]
+[
+  {
+    "id": "prf-ai-engineer",
+    "include": {
+      "education": [
+        {
+          "capabilities": [
+            "cap-lm-laurea",
+            "cap-lm-voto",
+            "cap-lm-curriculum",
+            "cap-lm-esame-machine-learning",
+            "cap-lm-esame-knowledge-engineering-bi",
+            "cap-lm-esame-distributed-systems",
+            "cap-tesi-assistente-ai",
+            "cap-tesi-llm-proteggere",
+            "cap-tesi-parsing",
+            "cap-tesi-prompt",
+            "cap-tesi-streamlit"
+          ],
+          "ref": "exp-unicam-lm"
+        },
+        {
+          "capabilities": [
+            "cap-lt-laurea"
+          ],
+          "ref": "exp-unicam-lt"
+        }
+      ],
+      "experiences": [
+        {
+          "capabilities": [
+            "cap-gf-ai-contesto",
+            "cap-gf-ai-classificatore",
+            "cap-shed-modello-rilevamento",
+            "cap-shed-coda-riconoscimenti",
+            "cap-shed-valutazione-modelli",
+            "cap-erp-metodo-claude-code",
+            "cap-erp-ricerca-articoli",
+            "cap-erp-verifica-funzionale",
+            "cap-erp-estrazione-pdf",
+            "cap-gf-se-software-plc",
+            "cap-gf-se-acquisizione",
+            "cap-gf-ai-refactoring",
+            "cap-gf-test-simulati"
+          ],
+          "ref": "exp-gf-impianti"
+        },
+        {
+          "capabilities": [],
+          "ref": "exp-esisoftware"
+        }
+      ],
+      "header": [],
+      "projects": [],
+      "skills_section": [
+        {
+          "capabilities": [
+            "cap-skill-llm-ollama",
+            "cap-skill-rag",
+            "cap-skill-prompt-engineering",
+            "cap-skill-machine-learning",
+            "cap-skill-computer-vision"
+          ],
+          "category": {
+            "en": "AI",
+            "it": "AI"
+          }
+        },
+        {
+          "capabilities": [
+            "cap-skill-python",
+            "cap-skill-sql",
+            "cap-skill-java",
+            "cap-skill-c",
+            "cap-skill-javascript"
+          ],
+          "category": {
+            "en": "Programming languages",
+            "it": "Linguaggi"
+          }
+        },
+        {
+          "capabilities": [
+            "cap-skill-chromadb",
+            "cap-skill-docling",
+            "cap-skill-etl-data-ingestion",
+            "cap-skill-numpy"
+          ],
+          "category": {
+            "en": "Data",
+            "it": "Dati"
+          }
+        },
+        {
+          "capabilities": [
+            "cap-skill-fastapi",
+            "cap-skill-django",
+            "cap-skill-postgresql",
+            "cap-skill-api-rest",
+            "cap-skill-concorrenza",
+            "cap-skill-pytest",
+            "cap-skill-git"
+          ],
+          "category": {
+            "en": "Backend & deployment",
+            "it": "Backend e deploy"
+          }
+        },
+        {
+          "capabilities": [
+            "cap-skill-italiano",
+            "cap-skill-inglese"
+          ],
+          "category": {
+            "en": "Languages",
+            "it": "Lingue"
+          }
+        }
+      ],
+      "summary": [
+        "cap-gf-ai-sintesi",
+        "cap-lm-ai-sintesi-tesi"
+      ]
+    },
+    "label": "AI Engineer",
+    "summary": {
+      "en": "Master's degree in Computer Science (2026); since February 2025, I have built in Python the production software of an industrial plant, where I integrated a machine vision model that detects oil leaks, and I now work mainly on a warehouse ERP in Django and PostgreSQL. Master's thesis: a RAG assistant with a local LLM (Ollama).",
+      "it": "Laurea Magistrale in Computer Science (2026); da febbraio 2025 ho sviluppato in Python il software di produzione di un impianto industriale, dove ho integrato un modello di visione artificiale che rileva le perdite d'olio, e ora lavoro soprattutto a un ERP in Django e PostgreSQL. Tesi: un assistente RAG con LLM locale (Ollama)."
+    },
+    "target_roles": [
+      {
+        "en": "Seeking an AI engineer role building AI-powered applications.",
+        "it": "Cerco un ruolo da AI engineer per sviluppare applicazioni basate sull’intelligenza artificiale."
+      }
+    ],
+    "title": {
+      "en": "Junior AI Engineer (Python) · LLMs, RAG & Computer Vision",
+      "it": "Junior AI Engineer (Python) · LLM, RAG e Computer Vision"
+    }
+  },
+  {
+    "id": "prf-data-scientist",
+    "include": {
+      "education": [
+        {
+          "capabilities": [
+            "cap-lm-laurea",
+            "cap-lm-voto",
+            "cap-lm-curriculum",
+            "cap-lm-esame-machine-learning",
+            "cap-lm-esame-big-data-management",
+            "cap-lm-esame-process-mining",
+            "cap-tesi-assistente-ai",
+            "cap-tesi-pipeline-efrag",
+            "cap-tesi-llm-proteggere",
+            "cap-tesi-streamlit"
+          ],
+          "ref": "exp-unicam-lm"
+        },
+        {
+          "capabilities": [
+            "cap-lt-laurea"
+          ],
+          "ref": "exp-unicam-lt"
+        }
+      ],
+      "experiences": [
+        {
+          "capabilities": [
+            "cap-gf-ds-contesto",
+            "cap-shed-valutazione-modelli",
+            "cap-gf-ds-classificatore",
+            "cap-shed-modello-rilevamento",
+            "cap-shed-coda-riconoscimenti",
+            "cap-gf-se-software-plc",
+            "cap-erp-migrazione-dati",
+            "cap-erp-ricerca-articoli",
+            "cap-erp-verifica-funzionale"
+          ],
+          "ref": "exp-gf-impianti"
+        },
+        {
+          "capabilities": [],
+          "ref": "exp-esisoftware"
+        }
+      ],
+      "header": [],
+      "projects": [],
+      "skills_section": [
+        {
+          "capabilities": [
+            "cap-skill-machine-learning",
+            "cap-skill-computer-vision",
+            "cap-skill-llm",
+            "cap-skill-rag",
+            "cap-skill-prompt-engineering"
+          ],
+          "category": {
+            "en": "AI",
+            "it": "AI"
+          }
+        },
+        {
+          "capabilities": [
+            "cap-skill-python",
+            "cap-skill-sql",
+            "cap-skill-java",
+            "cap-skill-c",
+            "cap-skill-javascript"
+          ],
+          "category": {
+            "en": "Programming languages",
+            "it": "Linguaggi"
+          }
+        },
+        {
+          "capabilities": [
+            "cap-skill-postgresql",
+            "cap-skill-numpy",
+            "cap-skill-etl-data-ingestion",
+            "cap-skill-big-data",
+            "cap-skill-process-mining",
+            "cap-skill-chromadb"
+          ],
+          "category": {
+            "en": "Data",
+            "it": "Dati"
+          }
+        },
+        {
+          "capabilities": [
+            "cap-skill-django",
+            "cap-skill-fastapi",
+            "cap-skill-streamlit",
+            "cap-skill-ollama",
+            "cap-skill-docling",
+            "cap-skill-pytest",
+            "cap-skill-git"
+          ],
+          "category": {
+            "en": "Tools",
+            "it": "Strumenti"
+          }
+        },
+        {
+          "capabilities": [
+            "cap-skill-italiano",
+            "cap-skill-inglese"
+          ],
+          "category": {
+            "en": "Languages",
+            "it": "Lingue"
+          }
+        }
+      ],
+      "summary": [
+        "cap-gf-ds-sintesi",
+        "cap-lm-curriculum",
+        "cap-shed-valutazione-modelli"
+      ]
+    },
+    "label": "Data Scientist",
+    "summary": {
+      "en": "Master's degree in Computer Science (2026), Business Informatics and Data Science track; since February 2025, I have built in Python the production software of an industrial plant and now work mainly on a warehouse ERP in Django and PostgreSQL. I evaluated the models that detect oil leaks on real data.",
+      "it": "Laurea Magistrale in Computer Science (2026), curriculum Business Informatics and Data Science; da febbraio 2025 ho sviluppato in Python il software di produzione di un impianto industriale e ora lavoro soprattutto a un ERP in Django e PostgreSQL. Ho valutato sui dati reali i modelli che rilevano le perdite d'olio."
+    },
+    "target_roles": [
+      {
+        "en": "Seeking a role applying machine learning and data analysis to real-world problems.",
+        "it": "Cerco un ruolo per applicare machine learning e analisi dei dati a problemi reali."
+      }
+    ],
+    "title": {
+      "en": "Junior Data Scientist (Python) · Computer Vision, LLMs & RAG",
+      "it": "Junior Data Scientist (Python) · Computer Vision, LLM e RAG"
+    }
+  },
+  {
+    "id": "prf-software-engineer",
+    "include": {
+      "education": [
+        {
+          "capabilities": [
+            "cap-lm-laurea",
+            "cap-lm-voto",
+            "cap-lm-curriculum",
+            "cap-lm-esame-distributed-systems",
+            "cap-lm-esame-machine-learning",
+            "cap-lm-esame-big-data-management",
+            "cap-tesi-assistente-ai"
+          ],
+          "ref": "exp-unicam-lm"
+        },
+        {
+          "capabilities": [
+            "cap-lt-laurea"
+          ],
+          "ref": "exp-unicam-lt"
+        }
+      ],
+      "experiences": [
+        {
+          "capabilities": [
+            "cap-gf-se-contesto",
+            "cap-erp-magazzino-django",
+            "cap-erp-migrazione-dati",
+            "cap-erp-ricerca-articoli",
+            "cap-erp-verifica-funzionale",
+            "cap-erp-backup-ripristino",
+            "cap-gf-se-software-plc",
+            "cap-shed-plc-snap7",
+            "cap-gf-se-acquisizione",
+            "cap-gf-se-classificatore",
+            "cap-shed-modello-rilevamento",
+            "cap-gf-se-refactoring",
+            "cap-gf-test-simulati"
+          ],
+          "ref": "exp-gf-impianti"
+        },
+        {
+          "capabilities": [
+            "cap-esi-frontend",
+            "cap-esi-websocket"
+          ],
+          "ref": "exp-esisoftware"
+        }
+      ],
+      "header": [],
+      "projects": [],
+      "skills_section": [
+        {
+          "capabilities": [
+            "cap-skill-django",
+            "cap-skill-postgresql",
+            "cap-skill-fastapi",
+            "cap-skill-api-rest",
+            "cap-skill-concorrenza",
+            "cap-skill-pytest",
+            "cap-skill-git"
+          ],
+          "category": {
+            "en": "Backend & testing",
+            "it": "Backend e test"
+          }
+        },
+        {
+          "capabilities": [
+            "cap-skill-python",
+            "cap-skill-sql",
+            "cap-skill-java",
+            "cap-skill-c",
+            "cap-skill-javascript"
+          ],
+          "category": {
+            "en": "Programming languages",
+            "it": "Linguaggi"
+          }
+        },
+        {
+          "capabilities": [
+            "cap-skill-plc-siemens",
+            "cap-skill-cobot-universal-robots",
+            "cap-skill-fotocamere-industriali"
+          ],
+          "category": {
+            "en": "Automation",
+            "it": "Automazione"
+          }
+        },
+        {
+          "capabilities": [
+            "cap-skill-numpy",
+            "cap-skill-rag",
+            "cap-skill-llm-ollama",
+            "cap-skill-chromadb"
+          ],
+          "category": {
+            "en": "AI & data",
+            "it": "AI e dati"
+          }
+        },
+        {
+          "capabilities": [
+            "cap-skill-italiano",
+            "cap-skill-inglese"
+          ],
+          "category": {
+            "en": "Languages",
+            "it": "Lingue"
+          }
+        }
+      ],
+      "summary": [
+        "cap-gf-se-sintesi"
+      ]
+    },
+    "label": "Software Engineer",
+    "summary": {
+      "en": "Master's degree in Computer Science (2026); since February 2025, I have built in Python the production software of a plant with a Siemens PLC, two cobots and cameras, and now work mainly on a warehouse ERP in Django and PostgreSQL. Reliability on real hardware: PLC protocol and processing that does not block the cycle.",
+      "it": "Laurea Magistrale in Computer Science (2026); da febbraio 2025 ho sviluppato in Python il software di produzione di un impianto con PLC Siemens, due cobot e fotocamere e ora lavoro soprattutto a un ERP in Django e PostgreSQL. Affidabilità sull'hardware reale: protocollo con il PLC ed elaborazione che non blocca il ciclo."
+    },
+    "target_roles": [
+      {
+        "en": "Seeking a Python backend developer or industrial automation role, with an interest in AI applications.",
+        "it": "Cerco un ruolo da sviluppatore backend Python o nell'automazione industriale, con interesse per le applicazioni di AI."
+      }
+    ],
+    "title": {
+      "en": "Software Engineer (Python) · Industrial Automation & AI",
+      "it": "Software Engineer (Python) · Automazione industriale e AI"
+    }
+  }
+]
