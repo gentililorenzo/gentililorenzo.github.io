@@ -2,7 +2,7 @@
 {{- $lang := site.Language.Lang -}}
 {{- range hugo.Data.projects }}
 <section class="entry" aria-labelledby="{{ .id }}">
-  <h2 id="{{ .id }}">{{ .name }}</h2>
+  <h2 id="{{ .id }}">{{ index .name $lang }}</h2>
   {{- with index .description_public $lang }}
   <p>{{ . }}</p>
   {{- end }}

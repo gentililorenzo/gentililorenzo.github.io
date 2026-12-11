@@ -23,7 +23,7 @@
     <ul>{{ partial "nav.html" . }}</ul>
   </nav>
   <div class="controls">
-    <button type="button" class="theme-toggle" aria-pressed="false" hidden>{{ partial "t.html" "theme_toggle" }}</button>
+    <button type="button" class="theme-toggle" data-label-dark="{{ partial "t.html" "theme_dark" }}" data-label-light="{{ partial "t.html" "theme_light" }}" hidden>{{ partial "t.html" "theme_dark" }}</button>
     {{- with .Translations }}
     <nav class="languages" aria-label="{{ partial "t.html" "language_switch" }}">
       {{- range . }}
