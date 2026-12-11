@@ -1,0 +1,33 @@
+{{- /* Esperienze di lavoro e tirocini. Con profili pubblicati, le capacità si leggono per profilo
+     (D-09: differenze fianco a fianco); senza, tutte quelle con contesto l'esperienza. */ -}}
+{{- $lang := site.Language.Lang -}}
+{{- $experiences := sort (where hugo.Data.experiences "kind" "in" (slice "work" "internship")) "kind" "desc" -}}
+{{- range $experiences }}
+{{- $exp := . }}
+<section class="entry" aria-labelledby="{{ .id }}">
+  <h2 id="{{ .id }}">{{ index .role $lang }}</h2>
+  {{- partial "experience-head.html" . }}
+  {{- partial "project-links.html" . }}
+  {{- if hugo.Data.profiles }}
+  {{- $blocks := slice }}
+  {{- range hugo.Data.profiles }}
+    {{- $profile := . }}
+    {{- range where .include.experiences "ref" $exp.id }}
+      {{- $caps := partial "capmaps.html" .capabilities }}
+      {{- if $caps }}{{ $blocks = $blocks | append (dict "label" $profile.label "caps" $caps) }}{{ end }}
+    {{- end }}
+  {{- end }}
+  {{- with $blocks }}
+  <h3>{{ partial "t.html" "details_for" }}</h3>
+  {{- range . }}
+  <details>
+    <summary>{{ .label }}</summary>
+    {{ partial "caps.html" .caps }}
+  </details>
+  {{- end }}
+  {{- end }}
+  {{- else }}
+  {{ partial "caps.html" (where hugo.Data.capabilities "context.ref" .id) }}
+  {{- end }}
+</section>
+{{- end -}}

@@ -1,0 +1,6 @@
+{{ define "title" }}{{ partial "t.html" "not_found_title" }} · {{ hugo.Data.site.heading }}{{ end }}
+{{ define "main" }}
+<h1>{{ partial "t.html" "not_found_title" }}</h1>
+<p>{{ partial "t.html" "not_found_text" }}</p>
+<p><a href="{{ site.Home.RelPermalink }}">{{ partial "t.html" "back_home" }}</a></p>
+{{ end }}

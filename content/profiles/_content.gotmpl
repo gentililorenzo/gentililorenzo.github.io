@@ -1,0 +1,13 @@
+{{/* Una pagina per profilo in ogni lingua, dai profili esportati (data/profiles.json). */}}
+{{ .EnableAllLanguages }}
+{{ $lang := .Site.Language.Lang }}
+{{ range hugo.Data.profiles }}
+  {{ $title := index .title $lang }}
+  {{ if $title }}
+    {{ $.AddPage (dict
+      "path" (strings.TrimPrefix "prf-" .id)
+      "title" $title
+      "params" (dict "profile" .id)
+    ) }}
+  {{ end }}
+{{ end }}

@@ -1,0 +1,8 @@
+{{- /* Organizzazione e qualificatore AI di un'esperienza, sotto il titolo scritto dalla vista. */ -}}
+{{- $lang := site.Language.Lang -}}
+{{- with .organization.name }}
+<p class="org">{{ . }}</p>
+{{- end }}
+{{- if .ai_qualifier }}{{ with index hugo.Data.site.ai_qualifier $lang }}
+<p class="qualifier">{{ . }}</p>
+{{- end }}{{ end -}}

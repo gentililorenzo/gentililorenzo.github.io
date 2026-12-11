@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html lang="{{ site.Language.Lang }}">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'">
+<title>{{ .Permalink }}</title>
+<link rel="canonical" href="{{ .Permalink }}">
+<script src="{{ "js/lang.js" | relURL }}"></script>
+<meta http-equiv="refresh" content="0; url={{ .Permalink }}">
+</head>
+<body><p><a href="{{ .Permalink }}">{{ .Permalink }}</a></p></body>
+</html>

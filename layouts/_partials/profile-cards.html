@@ -1,0 +1,15 @@
+{{- /* Un riquadro per profilo: titolo con il collegamento alla sua pagina e ruolo cercato. */ -}}
+{{- $lang := site.Language.Lang -}}
+<ul class="cards">
+{{- range . }}
+  {{- $profile := . -}}
+  {{- with site.GetPage (printf "/profiles/%s" (strings.TrimPrefix "prf-" .id)) }}
+  <li class="card">
+    <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+    {{- range $profile.target_roles }}{{ with index . $lang }}
+    <p>{{ . }}</p>
+    {{- end }}{{ end }}
+  </li>
+  {{- end }}
+{{- end }}
+</ul>

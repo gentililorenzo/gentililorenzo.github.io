@@ -1,0 +1,9 @@
+{{- $current := . -}}
+<li><a href="{{ site.Home.RelPermalink }}"{{ if .IsHome }} aria-current="page"{{ end }}>{{ partial "t.html" "home" }}</a></li>
+{{- range slice "profiles" "experience" "projects" "education" "skills" -}}
+  {{- if or (ne . "profiles") hugo.Data.profiles -}}
+    {{- with site.GetPage (printf "/%s" .) }}
+<li><a href="{{ .RelPermalink }}"{{ if eq .RelPermalink $current.RelPermalink }} aria-current="page"{{ end }}>{{ partial "t.html" .Params.view }}</a></li>
+    {{- end -}}
+  {{- end -}}
+{{- end -}}

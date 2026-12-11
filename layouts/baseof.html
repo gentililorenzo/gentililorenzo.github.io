@@ -1,0 +1,43 @@
+{{- $lang := site.Language.Lang -}}
+{{- $site := hugo.Data.site -}}
+<!DOCTYPE html>
+<html lang="{{ $lang }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>{{ block "title" . }}{{ hugo.Data.site.heading }}{{ end }}</title>
+<link rel="canonical" href="{{ .Permalink }}">
+{{- range .AllTranslations }}
+<link rel="alternate" hreflang="{{ .Language.Lang }}" href="{{ .Permalink }}">
+{{- end }}
+<link rel="stylesheet" href="{{ "css/site.css" | relURL }}">
+<script src="{{ "js/site.js" | relURL }}"></script>
+</head>
+<body>
+<a class="skip" href="#main">{{ partial "t.html" "skip_link" }}</a>
+<header class="site-header">
+  <p class="site-name"><a href="{{ site.Home.RelPermalink }}">{{ $site.heading }}</a></p>
+  <nav class="menu" aria-label="{{ partial "t.html" "nav_label" }}">
+    <ul>{{ partial "nav.html" . }}</ul>
+  </nav>
+  <div class="controls">
+    <button type="button" class="theme-toggle" aria-pressed="false" hidden>{{ partial "t.html" "theme_toggle" }}</button>
+    {{- with .Translations }}
+    <nav class="languages" aria-label="{{ partial "t.html" "language_switch" }}">
+      {{- range . }}
+      <a href="{{ .RelPermalink }}" hreflang="{{ .Language.Lang }}" lang="{{ .Language.Lang }}">{{ partial "t.html" (printf "lang_%s" .Language.Lang) }}</a>
+      {{- end }}
+    </nav>
+    {{- end }}
+  </div>
+</header>
+<main id="main">
+{{ block "main" . }}{{ end }}
+</main>
+<footer class="site-footer">
+  <nav aria-label="{{ partial "t.html" "contacts" }}">{{ partial "contacts.html" . }}</nav>
+</footer>
+</body>
+</html>

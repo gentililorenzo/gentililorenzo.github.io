@@ -1,0 +1,43 @@
+{{- /* Pagina di un profilo, come il CV master del profilo: ruolo cercato, sintesi, esperienze,
+     istruzione e progetti con le capacità scelte dal profilo (include). */ -}}
+{{- $lang := site.Language.Lang -}}
+{{- range where hugo.Data.profiles "id" .Params.profile }}
+{{- $profile := . }}
+<h1>{{ index .title $lang }}</h1>
+{{- range .target_roles }}{{ with index . $lang }}
+<p class="target"><strong>{{ partial "t.html" "target_role" }}:</strong> {{ . }}</p>
+{{- end }}{{ end }}
+{{- with index .summary $lang }}
+<p class="summary">{{ . }}</p>
+{{- end }}
+{{- range slice "experience" "education" }}
+{{- $key := . }}
+{{- with cond (eq $key "experience") $profile.include.experiences $profile.include.education }}
+<section aria-labelledby="{{ $key }}">
+  <h2 id="{{ $key }}">{{ partial "t.html" $key }}</h2>
+  {{- range . }}
+  {{- $item := . }}
+  {{- range where hugo.Data.experiences "id" .ref }}
+  <h3>{{ index .role $lang }}</h3>
+  {{- partial "experience-head.html" . }}
+  {{ partial "caps.html" (partial "capmaps.html" $item.capabilities) }}
+  {{- end }}
+  {{- end }}
+</section>
+{{- end }}
+{{- end }}
+{{- with .include.projects }}
+{{- $page := site.GetPage "/projects" }}
+<section aria-labelledby="projects">
+  <h2 id="projects">{{ partial "t.html" "projects" }}</h2>
+  <ul class="caps">
+  {{- range . }}{{ range where hugo.Data.projects "id" . }}
+    <li><a href="{{ $page.RelPermalink }}#{{ .id }}">{{ .name }}</a></li>
+  {{- end }}{{ end }}
+  </ul>
+</section>
+{{- end }}
+{{- with site.GetPage "/skills" }}
+<p class="related"><a href="{{ .RelPermalink }}">{{ partial "t.html" "skills" }}</a></p>
+{{- end }}
+{{- end -}}

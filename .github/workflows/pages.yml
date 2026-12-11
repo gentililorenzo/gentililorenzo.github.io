@@ -1,0 +1,61 @@
+# Build del sito con Hugo e pubblicazione su GitHub Pages (D-99).
+# Action ufficiali di GitHub fissate allo SHA del commit (letti il 11/12/2026 con git ls-remote);
+# Hugo scaricato dal rilascio ufficiale e verificato con lo SHA-256 del file dei checksum.
+# Permessi minimi: lettura nel build; pages e id-token solo nel job di deploy.
+name: Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    env:
+      HUGO_VERSION: 0.171.2
+      HUGO_SHA256: 00e1b0726d687284446337c5308d53a83e64758825a43248086a121124cf13a1
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Install Hugo
+        run: |
+          archive="hugo_${HUGO_VERSION}_linux-amd64.tar.gz"
+          curl -fsSL -o "$RUNNER_TEMP/$archive" \
+            "https://github.com/gohugoio/hugo/releases/download/v${HUGO_VERSION}/${archive}"
+          echo "${HUGO_SHA256}  $RUNNER_TEMP/$archive" | sha256sum --check --strict -
+          mkdir -p "$RUNNER_TEMP/hugo"
+          tar -xzf "$RUNNER_TEMP/$archive" -C "$RUNNER_TEMP/hugo" hugo
+          "$RUNNER_TEMP/hugo/hugo" version
+      - name: Build
+        run: |
+          "$RUNNER_TEMP/hugo/hugo" --gc --minify
+          # GitHub Pages cerca la pagina 404 alla radice: Hugo la scrive in ogni lingua
+          cp public/it/404.html public/404.html
+      - name: Upload artifact
+        uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
+        with:
+          path: public
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-24.04
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1

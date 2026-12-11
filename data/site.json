@@ -1,0 +1,140 @@
+{
+  "ai_qualifier": {
+    "en": "Developed with Claude Code; I reviewed or tested every change",
+    "it": "Sviluppo con Claude Code; ogni modifica rivista o provata"
+  },
+  "contacts": [
+    {
+      "kind": "linkedin",
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/lorenzo-gentili/"
+    },
+    {
+      "kind": "github",
+      "label": "GitHub",
+      "url": "https://github.com/gentililorenzo"
+    }
+  ],
+  "export_version": "1.1.0",
+  "heading": "Lorenzo Gentili - IT",
+  "languages": [
+    "en",
+    "it"
+  ],
+  "links": [
+    {
+      "kind": "repository",
+      "project": "prj-mve",
+      "url": "https://github.com/gentililorenzo/MVE"
+    }
+  ],
+  "name": "Lorenzo Gentili",
+  "skill_categories": {
+    "ai": {
+      "en": "AI",
+      "it": "AI"
+    },
+    "automazione": {
+      "en": "Industrial automation",
+      "it": "Automazione industriale"
+    },
+    "backend": {
+      "en": "Backend",
+      "it": "Backend"
+    },
+    "dati": {
+      "en": "Data",
+      "it": "Dati"
+    },
+    "deploy": {
+      "en": "Deployment",
+      "it": "Rilascio"
+    },
+    "dominio": {
+      "en": "Domain",
+      "it": "Dominio"
+    },
+    "formazione": {
+      "en": "Education",
+      "it": "Formazione"
+    },
+    "frontend": {
+      "en": "Frontend",
+      "it": "Frontend"
+    },
+    "ingegneria del software": {
+      "en": "Software engineering",
+      "it": "Ingegneria del software"
+    },
+    "interfacce": {
+      "en": "User interfaces",
+      "it": "Interfacce"
+    },
+    "linguaggi": {
+      "en": "Programming languages",
+      "it": "Linguaggi di programmazione"
+    },
+    "lingue": {
+      "en": "Languages",
+      "it": "Lingue"
+    },
+    "mobile": {
+      "en": "Mobile",
+      "it": "Mobile"
+    },
+    "strumenti": {
+      "en": "Tools",
+      "it": "Strumenti"
+    },
+    "test": {
+      "en": "Testing",
+      "it": "Test"
+    }
+  },
+  "ui": {
+    "en": {
+      "back_home": "Back to the home page",
+      "contacts": "Contact",
+      "details_for": "Details by profile",
+      "education": "Education",
+      "experience": "Experience",
+      "home": "Home",
+      "lang_en": "English",
+      "lang_it": "Italiano",
+      "language_switch": "Language",
+      "nav_label": "Main menu",
+      "not_found_text": "The page you are looking for does not exist.",
+      "not_found_title": "Page not found",
+      "profiles": "Profiles",
+      "projects": "Projects",
+      "related_experience": "Experience",
+      "skills": "Skills",
+      "skip_link": "Skip to content",
+      "source_code": "Source code",
+      "target_role": "Role sought",
+      "theme_toggle": "Dark theme"
+    },
+    "it": {
+      "back_home": "Torna alla pagina iniziale",
+      "contacts": "Contatti",
+      "details_for": "Dettagli per profilo",
+      "education": "Istruzione",
+      "experience": "Esperienze",
+      "home": "Home",
+      "lang_en": "English",
+      "lang_it": "Italiano",
+      "language_switch": "Lingua",
+      "nav_label": "Menu principale",
+      "not_found_text": "La pagina cercata non esiste.",
+      "not_found_title": "Pagina non trovata",
+      "profiles": "Profili",
+      "projects": "Progetti",
+      "related_experience": "Esperienza",
+      "skills": "Competenze",
+      "skip_link": "Vai al contenuto",
+      "source_code": "Codice sorgente",
+      "target_role": "Ruolo cercato",
+      "theme_toggle": "Tema scuro"
+    }
+  }
+}

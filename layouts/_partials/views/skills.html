@@ -1,0 +1,21 @@
+{{- /* Competenze senza contesto (D-99, punto 15), raggruppate per categoria della prima skill. */ -}}
+{{- $lang := site.Language.Lang -}}
+{{- $labels := hugo.Data.site.skill_categories -}}
+{{- $groups := dict -}}
+{{- range where hugo.Data.capabilities "context.ref" "eq" nil -}}
+  {{- $category := "altro" -}}
+  {{- with .skills }}{{ range first 1 (where hugo.Data.skills "id" (index . 0)) }}{{ $category = .category }}{{ end }}{{ end -}}
+  {{- $list := index $groups $category | default slice -}}
+  {{- $groups = merge $groups (dict $category ($list | append .)) -}}
+{{- end -}}
+{{- $sections := slice -}}
+{{- range $code, $caps := $groups -}}
+  {{- $label := index (index $labels $code | default dict) $lang | default $code -}}
+  {{- $sections = $sections | append (dict "label" $label "caps" $caps) -}}
+{{- end -}}
+{{- range sort $sections "label" }}
+<section class="entry">
+  <h2>{{ .label }}</h2>
+  {{ partial "caps.html" .caps }}
+</section>
+{{- end -}}

@@ -1,0 +1,5 @@
+<ul class="contacts">
+{{- range hugo.Data.site.contacts }}
+  <li><a href="{{ .url }}" rel="me noopener">{{ .label }}</a></li>
+{{- end }}
+</ul>

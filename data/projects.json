@@ -1,0 +1,29 @@
+[
+  {
+    "description_public": {
+      "en": "Warehouse ERP for G.F. Impianti in Django and PostgreSQL: immutable movements and stock protected by database constraints, material reservations per job, item search with Italian full-text, trigram similarity and typo correction, data migration from the previous system with reconciliation of totals, backup and restore tested locally. In the demo with the owner, the ERP found 5 items that the previous system could not find. Developed with Claude Code, using a method I designed: tasks as contracts with criteria to prove, a single check before merging, a read-only reviewer and autonomy limits in the permissions.",
+      "it": "ERP di magazzino per G.F. Impianti, in Django e PostgreSQL: movimenti immutabili e giacenze protette da vincoli del database, riserve di materiale per commessa, ricerca degli articoli full-text in italiano con similarità per trigrammi e correzione degli errori di battitura, migrazione dei dati dal gestionale precedente con riconciliazione dei totali, backup e ripristino provati in locale. Nella demo con il titolare l'ERP ha trovato 5 articoli che il gestionale precedente non trovava. Sviluppato con Claude Code, con un metodo che ho ideato: task come contratti con criteri da provare, un controllo unico prima del merge, un revisore in sola lettura e limiti di autonomia nei permessi."
+    },
+    "experience": "exp-gf-impianti",
+    "id": "prj-erp",
+    "name": "ERP di magazzino"
+  },
+  {
+    "description_public": {
+      "en": "Master's thesis: fully offline RAG assistant for sustainability reporting in SMEs (VSME standard). PDF extraction and chunking with Docling, local embeddings in ChromaDB, generation with a local LLM through Ollama, and a Streamlit application with a PDF report.",
+      "it": "Tesi magistrale: assistente RAG completamente offline per la rendicontazione di sostenibilità nelle PMI (standard VSME). Estrazione e suddivisione dei PDF con Docling, embedding locali in ChromaDB, generazione con un LLM locale tramite Ollama e applicazione Streamlit con report PDF."
+    },
+    "experience": "exp-unicam-lm",
+    "id": "prj-mve",
+    "name": "MVE: assistente per la rendicontazione VSME (tesi magistrale)"
+  },
+  {
+    "description_public": {
+      "en": "SHED: PC software with machine vision for the automated testing of tracked dumpers. Communication with a Siemens S7-1500 PLC through snap7 (handshake, watchdog, reconnection), recipes on two Universal Robots cobots, acquisition from two industrial cameras with the Spinnaker SDK, an oil-leak detection model integrated in the FastAPI server with a queue persisted in MongoDB, and a React and TypeScript operator UI. Local test bench with simulated hardware and offline evaluation of the models on historical pictures.",
+      "it": "SHED: software PC con visione artificiale per il collaudo automatizzato di dumper cingolati. Comunicazione con un PLC Siemens S7-1500 tramite snap7 (handshake, watchdog, riconnessione), ricette sui due cobot Universal Robots, acquisizione da due camere industriali con Spinnaker SDK, modello di rilevamento delle perdite d'olio integrato nel server FastAPI con una coda persistente in MongoDB, interfaccia operatore in React e TypeScript. Banco di prova locale con hardware simulato e valutazione fuori linea dei modelli sulle foto storiche."
+    },
+    "experience": "exp-gf-impianti",
+    "id": "prj-shed",
+    "name": "SHED: sistema di collaudo automatizzato con visione artificiale"
+  }
+]

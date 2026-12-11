@@ -1,0 +1,6 @@
+{{- /* Progetti di un'esperienza, con il collegamento alla pagina Progetti. */ -}}
+{{- $projects := where hugo.Data.projects "experience" .id -}}
+{{- with $projects -}}{{- with site.GetPage "/projects" }}{{ $page := . }}
+<p class="related">{{ partial "t.html" "projects" }}:
+{{- range $i, $p := $projects }}{{ if $i }},{{ end }} <a href="{{ $page.RelPermalink }}#{{ $p.id }}">{{ $p.name }}</a>{{ end }}</p>
+{{- end -}}{{- end -}}

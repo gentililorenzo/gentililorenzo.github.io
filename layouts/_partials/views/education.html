@@ -1,0 +1,10 @@
+{{- /* Titoli di studio, con le capacità che hanno come contesto il titolo. */ -}}
+{{- $lang := site.Language.Lang -}}
+{{- range sort (where hugo.Data.experiences "kind" "education") "id" }}
+<section class="entry" aria-labelledby="{{ .id }}">
+  <h2 id="{{ .id }}">{{ index .role $lang }}</h2>
+  {{- partial "experience-head.html" . }}
+  {{- partial "project-links.html" . }}
+  {{ partial "caps.html" (where hugo.Data.capabilities "context.ref" .id) }}
+</section>
+{{- end -}}

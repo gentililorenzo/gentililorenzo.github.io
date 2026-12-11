@@ -1,0 +1,20 @@
+{{- /* Progetti pubblici: descrizione, esperienza, capacità con contesto il progetto, codice sorgente. */ -}}
+{{- $lang := site.Language.Lang -}}
+{{- range hugo.Data.projects }}
+<section class="entry" aria-labelledby="{{ .id }}">
+  <h2 id="{{ .id }}">{{ .name }}</h2>
+  {{- with index .description_public $lang }}
+  <p>{{ . }}</p>
+  {{- end }}
+  {{- with .experience }}{{ range where hugo.Data.experiences "id" . }}
+  {{- $exp := . }}
+  {{- with site.GetPage (cond (eq .kind "education") "/education" "/experience") }}
+  <p class="related">{{ partial "t.html" "related_experience" }}: <a href="{{ .RelPermalink }}#{{ $exp.id }}">{{ index $exp.role $lang }}{{ with $exp.organization.name }}, {{ . }}{{ end }}</a></p>
+  {{- end }}
+  {{- end }}{{ end }}
+  {{ partial "caps.html" (where hugo.Data.capabilities "context.ref" .id) }}
+  {{- range where hugo.Data.site.links "project" .id }}
+  <p><a href="{{ .url }}" rel="noopener">{{ partial "t.html" "source_code" }}</a></p>
+  {{- end }}
+</section>
+{{- end -}}

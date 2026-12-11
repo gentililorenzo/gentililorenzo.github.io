@@ -1,0 +1,3 @@
+{{- /* Testo fisso dell'interfaccia nella lingua corrente, da data/site.json (config/site.yaml di career-kb). */ -}}
+{{- $ui := index hugo.Data.site.ui site.Language.Lang -}}
+{{- return (index $ui . | default .) -}}

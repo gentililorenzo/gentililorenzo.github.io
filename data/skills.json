@@ -1,0 +1,292 @@
+[
+  {
+    "category": "ingegneria del software",
+    "id": "skl-agentic-development",
+    "name": "Sviluppo agentico"
+  },
+  {
+    "category": "ingegneria del software",
+    "id": "skl-ai-assisted-development",
+    "name": "Sviluppo assistito da AI"
+  },
+  {
+    "category": "mobile",
+    "id": "skl-android",
+    "name": "Android"
+  },
+  {
+    "category": "frontend",
+    "id": "skl-angular",
+    "name": "Angular"
+  },
+  {
+    "category": "backend",
+    "id": "skl-async-worker",
+    "name": "Worker asincrono"
+  },
+  {
+    "category": "automazione",
+    "id": "skl-automated-testing",
+    "name": "Collaudo automatizzato"
+  },
+  {
+    "category": "dati",
+    "id": "skl-big-data",
+    "name": "Big Data"
+  },
+  {
+    "category": "linguaggi",
+    "id": "skl-c",
+    "name": "C"
+  },
+  {
+    "category": "dati",
+    "id": "skl-chromadb",
+    "name": "ChromaDB"
+  },
+  {
+    "category": "strumenti",
+    "id": "skl-claude-code",
+    "name": "Claude Code"
+  },
+  {
+    "category": "formazione",
+    "id": "skl-computer-science",
+    "name": "Computer Science"
+  },
+  {
+    "category": "ai",
+    "id": "skl-computer-vision",
+    "name": "Computer Vision"
+  },
+  {
+    "category": "backend",
+    "id": "skl-concurrency",
+    "name": "Concorrenza"
+  },
+  {
+    "category": "dati",
+    "id": "skl-data-ingestion",
+    "name": "Data ingestion"
+  },
+  {
+    "category": "formazione",
+    "id": "skl-distributed-systems",
+    "name": "Distributed Systems"
+  },
+  {
+    "category": "backend",
+    "id": "skl-django",
+    "name": "Django"
+  },
+  {
+    "category": "dati",
+    "id": "skl-docling",
+    "name": "Docling"
+  },
+  {
+    "category": "dominio",
+    "id": "skl-efrag",
+    "name": "EFRAG"
+  },
+  {
+    "category": "lingue",
+    "id": "skl-english",
+    "name": "Inglese"
+  },
+  {
+    "category": "dati",
+    "id": "skl-etl",
+    "name": "ETL"
+  },
+  {
+    "category": "backend",
+    "id": "skl-fastapi",
+    "name": "FastAPI"
+  },
+  {
+    "category": "frontend",
+    "id": "skl-frontend",
+    "name": "Front-end"
+  },
+  {
+    "category": "strumenti",
+    "id": "skl-git",
+    "name": "Git"
+  },
+  {
+    "category": "automazione",
+    "id": "skl-iiot",
+    "name": "IIoT"
+  },
+  {
+    "category": "automazione",
+    "id": "skl-industrial-cameras",
+    "name": "Fotocamere industriali"
+  },
+  {
+    "category": "lingue",
+    "id": "skl-italian",
+    "name": "Italiano"
+  },
+  {
+    "category": "linguaggi",
+    "id": "skl-java",
+    "name": "Java"
+  },
+  {
+    "category": "linguaggi",
+    "id": "skl-javascript",
+    "name": "JavaScript"
+  },
+  {
+    "category": "formazione",
+    "id": "skl-knowledge-engineering-bi",
+    "name": "Knowledge Engineering & Business Intelligence"
+  },
+  {
+    "category": "ai",
+    "id": "skl-llm",
+    "name": "LLM"
+  },
+  {
+    "category": "ai",
+    "id": "skl-machine-learning",
+    "name": "Machine Learning"
+  },
+  {
+    "category": "dati",
+    "id": "skl-mongodb",
+    "name": "MongoDB"
+  },
+  {
+    "category": "interfacce",
+    "id": "skl-monitoring-ui",
+    "name": "Interfaccia di monitoraggio"
+  },
+  {
+    "category": "dati",
+    "id": "skl-numpy",
+    "name": "NumPy"
+  },
+  {
+    "category": "ai",
+    "id": "skl-ollama",
+    "name": "Ollama"
+  },
+  {
+    "category": "dati",
+    "id": "skl-postgresql",
+    "name": "PostgreSQL"
+  },
+  {
+    "category": "dati",
+    "id": "skl-probabilita-statistica",
+    "name": "Probabilità e statistica"
+  },
+  {
+    "category": "dati",
+    "id": "skl-process-mining",
+    "name": "Process Mining"
+  },
+  {
+    "category": "ai",
+    "id": "skl-prompt-engineering",
+    "name": "Prompt engineering"
+  },
+  {
+    "category": "backend",
+    "id": "skl-pydantic",
+    "name": "Pydantic"
+  },
+  {
+    "category": "deploy",
+    "id": "skl-pyinstaller",
+    "name": "PyInstaller"
+  },
+  {
+    "category": "test",
+    "id": "skl-pytest",
+    "name": "pytest"
+  },
+  {
+    "category": "linguaggi",
+    "id": "skl-python",
+    "name": "Python"
+  },
+  {
+    "category": "ai",
+    "id": "skl-pytorch",
+    "name": "PyTorch"
+  },
+  {
+    "category": "ai",
+    "id": "skl-rag",
+    "name": "RAG"
+  },
+  {
+    "category": "frontend",
+    "id": "skl-react",
+    "name": "React"
+  },
+  {
+    "category": "ingegneria del software",
+    "id": "skl-refactoring",
+    "name": "Refactoring"
+  },
+  {
+    "category": "backend",
+    "id": "skl-rest-api",
+    "name": "API REST"
+  },
+  {
+    "category": "automazione",
+    "id": "skl-siemens-s7-1500",
+    "name": "PLC Siemens S7-1500"
+  },
+  {
+    "category": "automazione",
+    "id": "skl-snap7",
+    "name": "Snap7"
+  },
+  {
+    "category": "automazione",
+    "id": "skl-spinnaker",
+    "name": "Spinnaker SDK"
+  },
+  {
+    "category": "linguaggi",
+    "id": "skl-sql",
+    "name": "SQL"
+  },
+  {
+    "category": "interfacce",
+    "id": "skl-streamlit",
+    "name": "Streamlit"
+  },
+  {
+    "category": "linguaggi",
+    "id": "skl-typescript",
+    "name": "TypeScript"
+  },
+  {
+    "category": "automazione",
+    "id": "skl-universal-robots",
+    "name": "Universal Robots"
+  },
+  {
+    "category": "dominio",
+    "id": "skl-vsme",
+    "name": "VSME"
+  },
+  {
+    "category": "backend",
+    "id": "skl-websocket",
+    "name": "WebSocket"
+  },
+  {
+    "category": "mobile",
+    "id": "skl-zebra-tablets",
+    "name": "Tablet Zebra"
+  }
+]

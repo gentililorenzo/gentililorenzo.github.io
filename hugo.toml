@@ -1,0 +1,17 @@
+# Sito generato dai dati di data/, scritti dall'export pubblico di career-kb (D-99).
+# Nessun testo si scrive a mano: pagine, titoli ed etichette vengono da data/*.json.
+baseURL = "https://gentililorenzo.github.io/"
+defaultContentLanguage = "it"
+defaultContentLanguageInSubdir = true
+disableKinds = ["taxonomy", "term", "rss"]
+enableRobotsTXT = false
+disableHugoGeneratorInject = true
+
+[languages.it]
+weight = 1
+
+[languages.en]
+weight = 2
+
+[markup.goldmark.renderer]
+unsafe = false

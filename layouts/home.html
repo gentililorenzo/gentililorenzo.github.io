@@ -1,0 +1,13 @@
+{{ define "main" }}
+<h1>{{ hugo.Data.site.heading }}</h1>
+{{- with hugo.Data.profiles }}
+<section aria-labelledby="profili">
+  <h2 id="profili">{{ partial "t.html" "profiles" }}</h2>
+  {{ partial "profile-cards.html" . }}
+</section>
+{{- end }}
+<section aria-labelledby="contatti">
+  <h2 id="contatti">{{ partial "t.html" "contacts" }}</h2>
+  {{ partial "contacts.html" . }}
+</section>
+{{ end }}

@@ -1,0 +1,13 @@
+{{- /* Elenco delle frasi delle capacità nella lingua corrente; una frase senza questa lingua non si mostra. */ -}}
+{{- $lang := site.Language.Lang -}}
+{{- $items := slice -}}
+{{- range . -}}
+  {{- with index .statement $lang -}}{{- $items = $items | append . -}}{{- end -}}
+{{- end -}}
+{{- with $items }}
+<ul class="caps">
+{{- range . }}
+  <li>{{ . }}</li>
+{{- end }}
+</ul>
+{{- end -}}

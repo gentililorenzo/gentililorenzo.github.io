@@ -1,0 +1,108 @@
+[
+  {
+    "ai_qualifier": false,
+    "capabilities": [
+      "cap-esi-frontend",
+      "cap-esi-websocket"
+    ],
+    "facts": [],
+    "id": "exp-esisoftware",
+    "kind": "internship",
+    "organization": {
+      "name": "Esisoftware"
+    },
+    "role": {
+      "en": "Android & Angular Developer Intern",
+      "it": "Tirocinio Android & Angular Developer"
+    }
+  },
+  {
+    "ai_qualifier": true,
+    "capabilities": [
+      "cap-gf-ai-sintesi",
+      "cap-gf-ds-sintesi",
+      "cap-gf-se-sintesi",
+      "cap-gf-ai-contesto",
+      "cap-gf-ds-contesto",
+      "cap-gf-se-contesto",
+      "cap-gf-ai-classificatore",
+      "cap-gf-ai-backend",
+      "cap-gf-ai-refactoring",
+      "cap-gf-test-simulati",
+      "cap-gf-ai-interfaccia",
+      "cap-gf-rilascio-eseguibile",
+      "cap-gf-ds-classificatore",
+      "cap-gf-ds-acquisizione",
+      "cap-gf-ds-sostituzione",
+      "cap-gf-ds-refactoring-test",
+      "cap-gf-se-software-plc",
+      "cap-gf-se-acquisizione",
+      "cap-gf-se-classificatore",
+      "cap-gf-se-backend-interfaccia",
+      "cap-gf-se-refactoring"
+    ],
+    "facts": [],
+    "id": "exp-gf-impianti",
+    "kind": "work",
+    "organization": {
+      "name": "G.F. Impianti"
+    },
+    "role": {
+      "en": "Software Developer",
+      "it": "Software Developer"
+    }
+  },
+  {
+    "ai_qualifier": false,
+    "capabilities": [
+      "cap-lm-ai-sintesi-tesi",
+      "cap-lm-ds-sintesi-tesi",
+      "cap-lm-laurea",
+      "cap-lm-voto",
+      "cap-lm-curriculum",
+      "cap-lm-esame-machine-learning",
+      "cap-lm-esame-knowledge-engineering-bi",
+      "cap-lm-esame-distributed-systems",
+      "cap-lm-esame-big-data-management",
+      "cap-lm-esame-process-mining",
+      "cap-tesi-assistente-conversazionale",
+      "cap-tesi-assistente-ai",
+      "cap-tesi-llm-proteggere",
+      "cap-tesi-llm-protetti",
+      "cap-tesi-parsing",
+      "cap-tesi-pipeline-efrag",
+      "cap-tesi-indicizzazione-kb",
+      "cap-tesi-prompt",
+      "cap-tesi-streamlit"
+    ],
+    "facts": [],
+    "id": "exp-unicam-lm",
+    "kind": "education",
+    "organization": {
+      "name": "Università di Camerino"
+    },
+    "role": {
+      "en": "Master's Degree in Computer Science (LM-18)",
+      "it": "Laurea Magistrale in Computer Science (LM-18)"
+    }
+  },
+  {
+    "ai_qualifier": false,
+    "capabilities": [
+      "cap-lt-laurea",
+      "cap-skill-sql",
+      "cap-skill-java",
+      "cap-skill-c"
+    ],
+    "facts": [],
+    "id": "exp-unicam-lt",
+    "kind": "education",
+    "organization": {
+      "name": "Università di Camerino"
+    },
+    "role": {
+      "en": "Bachelor's Degree in Computer Science (L-31)",
+      "it": "Laurea Triennale in Informatica (L-31)"
+    }
+  }
+]

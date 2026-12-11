@@ -1,0 +1,8 @@
+{{- /* Dagli ID alle capacità esportate, nello stesso ordine; un ID non esportato si salta. */ -}}
+{{- $out := slice -}}
+{{- range . -}}
+  {{- range first 1 (where hugo.Data.capabilities "id" .) -}}
+    {{- $out = $out | append . -}}
+  {{- end -}}
+{{- end -}}
+{{- return $out -}}
