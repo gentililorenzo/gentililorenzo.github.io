@@ -32,7 +32,7 @@
   <h2 id="projects">{{ partial "t.html" "projects" }}</h2>
   <ul class="caps">
   {{- range . }}{{ range where hugo.Data.projects "id" . }}
-    <li><a href="{{ $page.RelPermalink }}#{{ .id }}">{{ .name }}</a></li>
+    <li><a href="{{ $page.RelPermalink }}#{{ .id }}">{{ index .name $lang }}</a></li>
   {{- end }}{{ end }}
   </ul>
 </section>

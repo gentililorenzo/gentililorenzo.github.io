@@ -6,7 +6,10 @@
     },
     "experience": "exp-gf-impianti",
     "id": "prj-erp",
-    "name": "ERP di magazzino"
+    "name": {
+      "en": "Warehouse ERP",
+      "it": "ERP di magazzino"
+    }
   },
   {
     "description_public": {
@@ -15,7 +18,10 @@
     },
     "experience": "exp-unicam-lm",
     "id": "prj-mve",
-    "name": "MVE: assistente per la rendicontazione VSME (tesi magistrale)"
+    "name": {
+      "en": "MVE: assistant for VSME reporting (master's thesis)",
+      "it": "MVE: assistente per la rendicontazione VSME (tesi magistrale)"
+    }
   },
   {
     "description_public": {
@@ -24,6 +30,9 @@
     },
     "experience": "exp-gf-impianti",
     "id": "prj-shed",
-    "name": "SHED: sistema di collaudo automatizzato con visione artificiale"
+    "name": {
+      "en": "SHED: automated testing system with machine vision",
+      "it": "SHED: sistema di collaudo automatizzato con visione artificiale"
+    }
   }
 ]

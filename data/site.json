@@ -15,7 +15,7 @@
       "url": "https://github.com/gentililorenzo"
     }
   ],
-  "export_version": "1.1.0",
+  "export_version": "1.2.0",
   "heading": "Lorenzo Gentili - IT",
   "languages": [
     "en",
@@ -112,7 +112,8 @@
       "skip_link": "Skip to content",
       "source_code": "Source code",
       "target_role": "Role sought",
-      "theme_toggle": "Dark theme"
+      "theme_dark": "Dark mode",
+      "theme_light": "Light mode"
     },
     "it": {
       "back_home": "Torna alla pagina iniziale",
@@ -134,7 +135,8 @@
       "skip_link": "Vai al contenuto",
       "source_code": "Codice sorgente",
       "target_role": "Ruolo cercato",
-      "theme_toggle": "Tema scuro"
+      "theme_dark": "Tema scuro",
+      "theme_light": "Tema chiaro"
     }
   }
 }

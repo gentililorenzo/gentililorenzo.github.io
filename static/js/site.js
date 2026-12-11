@@ -14,13 +14,17 @@
   document.addEventListener("DOMContentLoaded", function () {
     var button = document.querySelector(".theme-toggle");
     if (button) {
+      // Il testo dice l'azione: "Tema chiaro" quando il tema è scuro, e viceversa
+      var label = function () {
+        button.textContent = button.getAttribute(isDark() ? "data-label-light" : "data-label-dark");
+      };
+      label();
       button.hidden = false;
-      button.setAttribute("aria-pressed", String(isDark()));
       button.addEventListener("click", function () {
         var next = isDark() ? "light" : "dark";
         root.setAttribute("data-theme", next);
         save("theme", next);
-        button.setAttribute("aria-pressed", String(next === "dark"));
+        label();
       });
     }
     var links = document.querySelectorAll(".languages a[hreflang]");
