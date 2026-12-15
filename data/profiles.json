@@ -29,7 +29,6 @@
       "experiences": [
         {
           "capabilities": [
-            "cap-gf-ai-contesto",
             "cap-gf-ai-classificatore",
             "cap-shed-modello-rilevamento",
             "cap-shed-coda-riconoscimenti",
@@ -41,7 +40,9 @@
             "cap-gf-se-software-plc",
             "cap-gf-se-acquisizione",
             "cap-gf-ai-refactoring",
-            "cap-gf-test-simulati"
+            "cap-gf-test-simulati",
+            "cap-shed-sottotitolo",
+            "cap-erp-sottotitolo"
           ],
           "ref": "exp-gf-impianti"
         },
@@ -118,14 +119,13 @@
         }
       ],
       "summary": [
-        "cap-gf-ai-sintesi",
-        "cap-lm-ai-sintesi-tesi"
+        "cap-gf-ai-profilo"
       ]
     },
     "label": "AI Engineer",
     "summary": {
-      "en": "Master's degree in Computer Science (2026); since February 2025, I have built in Python the production software of an industrial plant, where I integrated a machine vision model that detects oil leaks, and I now work mainly on a warehouse ERP in Django and PostgreSQL. Master's thesis: a RAG assistant with a local LLM (Ollama).",
-      "it": "Laurea Magistrale in Computer Science (2026); da febbraio 2025 ho sviluppato in Python il software di produzione di un impianto industriale, dove ho integrato un modello di visione artificiale che rileva le perdite d'olio, e ora lavoro soprattutto a un ERP in Django e PostgreSQL. Tesi: un assistente RAG con LLM locale (Ollama)."
+      "en": "Master's degree in Computer Science (2026). At an electrical installation company, I developed two projects in Python with Claude Code: automated testing software for tracked dumpers, which detects oil leaks and communicates with a Siemens PLC and two cobots, and a warehouse ERP in Django and PostgreSQL.",
+      "it": "Laurea Magistrale in Computer Science (2026). In un'azienda di impianti elettrici ho sviluppato in Python, con Claude Code, due progetti: il software di collaudo automatizzato di dumper cingolati, che rileva le perdite d'olio e comunica con un PLC Siemens e due cobot, e un ERP di magazzino in Django e PostgreSQL."
     },
     "target_roles": [
       {
@@ -167,7 +167,6 @@
       "experiences": [
         {
           "capabilities": [
-            "cap-gf-ds-contesto",
             "cap-shed-valutazione-modelli",
             "cap-gf-ds-classificatore",
             "cap-shed-modello-rilevamento",
@@ -175,7 +174,9 @@
             "cap-gf-se-software-plc",
             "cap-erp-migrazione-dati",
             "cap-erp-ricerca-articoli",
-            "cap-erp-verifica-funzionale"
+            "cap-erp-verifica-funzionale",
+            "cap-shed-sottotitolo",
+            "cap-erp-sottotitolo"
           ],
           "ref": "exp-gf-impianti"
         },
@@ -254,15 +255,14 @@
         }
       ],
       "summary": [
-        "cap-gf-ds-sintesi",
         "cap-lm-curriculum",
-        "cap-shed-valutazione-modelli"
+        "cap-gf-ds-profilo"
       ]
     },
     "label": "Data Scientist",
     "summary": {
-      "en": "Master's degree in Computer Science (2026), Business Informatics and Data Science track; since February 2025, I have built in Python the production software of an industrial plant and now work mainly on a warehouse ERP in Django and PostgreSQL. I evaluated the models that detect oil leaks on real data.",
-      "it": "Laurea Magistrale in Computer Science (2026), curriculum Business Informatics and Data Science; da febbraio 2025 ho sviluppato in Python il software di produzione di un impianto industriale e ora lavoro soprattutto a un ERP in Django e PostgreSQL. Ho valutato sui dati reali i modelli che rilevano le perdite d'olio."
+      "en": "Master's degree in Computer Science (2026), Business Informatics and Data Science track. At an electrical installation company, I developed two projects in Python: automated testing software for tracked dumpers, which detects oil leaks, and a warehouse ERP in Django and PostgreSQL.",
+      "it": "Laurea Magistrale in Computer Science (2026), curriculum Business Informatics and Data Science. In un'azienda di impianti elettrici ho sviluppato in Python due progetti: il software di collaudo automatizzato di dumper cingolati, che rileva le perdite d'olio, e un ERP di magazzino in Django e PostgreSQL."
     },
     "target_roles": [
       {
@@ -285,8 +285,6 @@
             "cap-lm-voto",
             "cap-lm-curriculum",
             "cap-lm-esame-distributed-systems",
-            "cap-lm-esame-machine-learning",
-            "cap-lm-esame-big-data-management",
             "cap-tesi-assistente-ai"
           ],
           "ref": "exp-unicam-lm"
@@ -301,19 +299,19 @@
       "experiences": [
         {
           "capabilities": [
-            "cap-gf-se-contesto",
             "cap-erp-magazzino-django",
             "cap-erp-migrazione-dati",
             "cap-erp-ricerca-articoli",
             "cap-erp-verifica-funzionale",
-            "cap-erp-backup-ripristino",
             "cap-gf-se-software-plc",
             "cap-shed-plc-snap7",
             "cap-gf-se-acquisizione",
             "cap-gf-se-classificatore",
             "cap-shed-modello-rilevamento",
             "cap-gf-se-refactoring",
-            "cap-gf-test-simulati"
+            "cap-gf-test-simulati",
+            "cap-erp-sottotitolo",
+            "cap-shed-sottotitolo"
           ],
           "ref": "exp-gf-impianti"
         },
@@ -391,13 +389,13 @@
         }
       ],
       "summary": [
-        "cap-gf-se-sintesi"
+        "cap-gf-se-profilo"
       ]
     },
     "label": "Software Engineer",
     "summary": {
-      "en": "Master's degree in Computer Science (2026); since February 2025, I have built in Python the production software of a plant with a Siemens PLC, two cobots and cameras, and now work mainly on a warehouse ERP in Django and PostgreSQL. Reliability on real hardware: PLC protocol and processing that does not block the cycle.",
-      "it": "Laurea Magistrale in Computer Science (2026); da febbraio 2025 ho sviluppato in Python il software di produzione di un impianto con PLC Siemens, due cobot e fotocamere e ora lavoro soprattutto a un ERP in Django e PostgreSQL. Affidabilità sull'hardware reale: protocollo con il PLC ed elaborazione che non blocca il ciclo."
+      "en": "Master's degree in Computer Science (2026). At an electrical installation company, I developed two projects in Python: automated testing software for tracked dumpers, which detects oil leaks and communicates with a Siemens PLC and two cobots, and a warehouse ERP in Django and PostgreSQL.",
+      "it": "Laurea Magistrale in Computer Science (2026). In un'azienda di impianti elettrici ho sviluppato in Python due progetti: il software di collaudo automatizzato di dumper cingolati, che rileva le perdite d'olio e comunica con un PLC Siemens e due cobot, e un ERP di magazzino in Django e PostgreSQL."
     },
     "target_roles": [
       {

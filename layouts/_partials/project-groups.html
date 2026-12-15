@@ -1,0 +1,61 @@
+{{- /* Capacità di un'esperienza divise per progetto (D-117), come nei CV: un gruppo per progetto,
+     nell'ordine in cui il progetto compare, con titolo il sottotitolo del progetto o, senza, il suo
+     nome; le capacità senza progetto in un gruppo senza titolo. Una frase già vista nella lingua
+     della pagina non si ripete. Argomento: dict con "caps" e "variants"; con "variants" vero, nel
+     gruppo una capacità va subito dopo la prima con cui condivide almeno il 60% delle skill, così
+     le varianti di uno stesso punto scritte per profili diversi stanno una accanto all'altra.
+     Restituisce una lista di dict con "title" e "caps". */ -}}
+{{- $lang := site.Language.Lang -}}
+{{- $none := "-" -}}
+{{- $keys := slice -}}
+{{- $groups := dict -}}
+{{- $seen := slice -}}
+{{- range partial "no-subtitles.html" .caps -}}
+  {{- $text := index .statement $lang | default "" -}}
+  {{- if not (and $text (in $seen $text)) -}}
+    {{- if $text }}{{ $seen = $seen | append $text }}{{ end -}}
+    {{- $key := $none -}}
+    {{- if and (eq .context.type "project") .context.ref }}{{ $key = .context.ref }}{{ end -}}
+    {{- if not (in $keys $key) }}{{ $keys = $keys | append $key }}{{ end -}}
+    {{- $groups = merge $groups (dict $key ((index $groups $key | default slice) | append .)) -}}
+  {{- end -}}
+{{- end -}}
+{{- $variants := .variants -}}
+{{- $out := slice -}}
+{{- range $keys -}}
+  {{- $key := . -}}
+  {{- $title := "" -}}
+  {{- if ne $key $none -}}
+    {{- range where hugo.Data.projects "id" $key }}{{ $title = index .name $lang }}{{ end -}}
+    {{- with index hugo.Data.site.project_subtitles $key -}}
+      {{- range where hugo.Data.capabilities "id" . }}{{ with index .statement $lang }}{{ $title = . }}{{ end }}{{ end -}}
+    {{- end -}}
+  {{- end -}}
+  {{- $caps := index $groups $key -}}
+  {{- if $variants -}}
+    {{- $clusters := slice -}}
+    {{- range $caps -}}
+      {{- $cap := . -}}
+      {{- $placed := false -}}
+      {{- $next := slice -}}
+      {{- range $clusters -}}
+        {{- $members := .members -}}
+        {{- if not $placed -}}
+          {{- $match := false -}}
+          {{- range $members -}}
+            {{- $all := len (union .skills $cap.skills) -}}
+            {{- if and $all (ge (mul (len (intersect .skills $cap.skills)) 10) (mul $all 6)) }}{{ $match = true }}{{ end -}}
+          {{- end -}}
+          {{- if $match }}{{ $members = $members | append $cap }}{{ $placed = true }}{{ end -}}
+        {{- end -}}
+        {{- $next = $next | append (dict "members" $members) -}}
+      {{- end -}}
+      {{- if not $placed }}{{ $next = $next | append (dict "members" (slice $cap)) }}{{ end -}}
+      {{- $clusters = $next -}}
+    {{- end -}}
+    {{- $caps = slice -}}
+    {{- range $clusters }}{{ range .members }}{{ $caps = $caps | append . }}{{ end }}{{ end -}}
+  {{- end -}}
+  {{- $out = $out | append (dict "title" $title "caps" $caps) -}}
+{{- end -}}
+{{- return $out -}}
