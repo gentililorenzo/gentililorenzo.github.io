@@ -101,6 +101,21 @@
       "ref": "prj-erp",
       "type": "project"
     },
+    "id": "cap-erp-sottotitolo",
+    "skills": [
+      "skl-django",
+      "skl-postgresql"
+    ],
+    "statement": {
+      "en": "Warehouse ERP in Django and PostgreSQL",
+      "it": "ERP di magazzino in Django e PostgreSQL"
+    }
+  },
+  {
+    "context": {
+      "ref": "prj-erp",
+      "type": "project"
+    },
     "id": "cap-erp-verifica-funzionale",
     "skills": [
       "skl-ai-assisted-development",
@@ -145,8 +160,8 @@
   },
   {
     "context": {
-      "ref": "exp-gf-impianti",
-      "type": "experience"
+      "ref": "prj-shed",
+      "type": "project"
     },
     "id": "cap-gf-ai-backend",
     "skills": [
@@ -163,8 +178,8 @@
   },
   {
     "context": {
-      "ref": "exp-gf-impianti",
-      "type": "experience"
+      "ref": "prj-shed",
+      "type": "project"
     },
     "id": "cap-gf-ai-classificatore",
     "skills": [
@@ -173,29 +188,14 @@
       "skl-fastapi"
     ],
     "statement": {
-      "en": "Integrated the oil-leak detection model (Faster R-CNN) into production in a non-blocking asynchronous worker of the FastAPI server",
+      "en": "Integrated the oil-leak detection model (Faster R-CNN) into production in an asynchronous worker of the FastAPI server",
       "it": "Integrato in produzione il modello di rilevamento delle perdite d'olio (Faster R-CNN) in un worker asincrono del server FastAPI"
     }
   },
   {
     "context": {
-      "ref": "exp-gf-impianti",
-      "type": "experience"
-    },
-    "id": "cap-gf-ai-contesto",
-    "skills": [
-      "skl-computer-vision",
-      "skl-automated-testing"
-    ],
-    "statement": {
-      "en": "Two projects: a warehouse ERP; PC software with machine vision for the automated testing of tracked dumpers",
-      "it": "Due progetti: ERP di magazzino; software PC con visione artificiale per il collaudo automatizzato di dumper cingolati"
-    }
-  },
-  {
-    "context": {
-      "ref": "exp-gf-impianti",
-      "type": "experience"
+      "ref": "prj-shed",
+      "type": "project"
     },
     "id": "cap-gf-ai-interfaccia",
     "skills": [
@@ -210,6 +210,28 @@
     "context": {
       "ref": "exp-gf-impianti",
       "type": "experience"
+    },
+    "id": "cap-gf-ai-profilo",
+    "skills": [
+      "skl-python",
+      "skl-claude-code",
+      "skl-ai-assisted-development",
+      "skl-automated-testing",
+      "skl-computer-vision",
+      "skl-siemens-s7-1500",
+      "skl-universal-robots",
+      "skl-django",
+      "skl-postgresql"
+    ],
+    "statement": {
+      "en": "At an electrical installation company, I developed two projects in Python with Claude Code: automated testing software for tracked dumpers, which detects oil leaks and communicates with a Siemens PLC and two cobots, and a warehouse ERP in Django and PostgreSQL",
+      "it": "In un'azienda di impianti elettrici ho sviluppato in Python, con Claude Code, due progetti: il software di collaudo automatizzato di dumper cingolati, che rileva le perdite d'olio e comunica con un PLC Siemens e due cobot, e un ERP di magazzino in Django e PostgreSQL"
+    }
+  },
+  {
+    "context": {
+      "ref": "prj-shed",
+      "type": "project"
     },
     "id": "cap-gf-ai-refactoring",
     "skills": [
@@ -241,8 +263,8 @@
   },
   {
     "context": {
-      "ref": "exp-gf-impianti",
-      "type": "experience"
+      "ref": "prj-shed",
+      "type": "project"
     },
     "id": "cap-gf-ds-acquisizione",
     "skills": [
@@ -257,8 +279,8 @@
   },
   {
     "context": {
-      "ref": "exp-gf-impianti",
-      "type": "experience"
+      "ref": "prj-shed",
+      "type": "project"
     },
     "id": "cap-gf-ds-classificatore",
     "skills": [
@@ -276,20 +298,23 @@
       "ref": "exp-gf-impianti",
       "type": "experience"
     },
-    "id": "cap-gf-ds-contesto",
+    "id": "cap-gf-ds-profilo",
     "skills": [
+      "skl-python",
+      "skl-automated-testing",
       "skl-computer-vision",
-      "skl-automated-testing"
+      "skl-django",
+      "skl-postgresql"
     ],
     "statement": {
-      "en": "Two projects: a warehouse ERP; PC software with machine vision for the automated testing of tracked dumpers",
-      "it": "Due progetti: ERP di magazzino; software PC con visione artificiale per il collaudo automatizzato di dumper cingolati"
+      "en": "At an electrical installation company, I developed two projects in Python: automated testing software for tracked dumpers, which detects oil leaks, and a warehouse ERP in Django and PostgreSQL",
+      "it": "In un'azienda di impianti elettrici ho sviluppato in Python due progetti: il software di collaudo automatizzato di dumper cingolati, che rileva le perdite d'olio, e un ERP di magazzino in Django e PostgreSQL"
     }
   },
   {
     "context": {
-      "ref": "exp-gf-impianti",
-      "type": "experience"
+      "ref": "prj-shed",
+      "type": "project"
     },
     "id": "cap-gf-ds-refactoring-test",
     "skills": [
@@ -319,8 +344,8 @@
   },
   {
     "context": {
-      "ref": "exp-gf-impianti",
-      "type": "experience"
+      "ref": "prj-shed",
+      "type": "project"
     },
     "id": "cap-gf-ds-sostituzione",
     "skills": [
@@ -333,8 +358,8 @@
   },
   {
     "context": {
-      "ref": "exp-gf-impianti",
-      "type": "experience"
+      "ref": "prj-shed",
+      "type": "project"
     },
     "id": "cap-gf-rilascio-eseguibile",
     "skills": [
@@ -347,8 +372,8 @@
   },
   {
     "context": {
-      "ref": "exp-gf-impianti",
-      "type": "experience"
+      "ref": "prj-shed",
+      "type": "project"
     },
     "id": "cap-gf-se-acquisizione",
     "skills": [
@@ -362,8 +387,8 @@
   },
   {
     "context": {
-      "ref": "exp-gf-impianti",
-      "type": "experience"
+      "ref": "prj-shed",
+      "type": "project"
     },
     "id": "cap-gf-se-backend-interfaccia",
     "skills": [
@@ -377,8 +402,8 @@
   },
   {
     "context": {
-      "ref": "exp-gf-impianti",
-      "type": "experience"
+      "ref": "prj-shed",
+      "type": "project"
     },
     "id": "cap-gf-se-classificatore",
     "skills": [
@@ -395,19 +420,25 @@
       "ref": "exp-gf-impianti",
       "type": "experience"
     },
-    "id": "cap-gf-se-contesto",
+    "id": "cap-gf-se-profilo",
     "skills": [
-      "skl-automated-testing"
+      "skl-python",
+      "skl-automated-testing",
+      "skl-computer-vision",
+      "skl-siemens-s7-1500",
+      "skl-universal-robots",
+      "skl-django",
+      "skl-postgresql"
     ],
     "statement": {
-      "en": "Two projects: a warehouse ERP; PC software for the automated testing of tracked dumpers",
-      "it": "Due progetti: ERP di magazzino; software PC per il collaudo automatizzato di dumper cingolati"
+      "en": "At an electrical installation company, I developed two projects in Python: automated testing software for tracked dumpers, which detects oil leaks and communicates with a Siemens PLC and two cobots, and a warehouse ERP in Django and PostgreSQL",
+      "it": "In un'azienda di impianti elettrici ho sviluppato in Python due progetti: il software di collaudo automatizzato di dumper cingolati, che rileva le perdite d'olio e comunica con un PLC Siemens e due cobot, e un ERP di magazzino in Django e PostgreSQL"
     }
   },
   {
     "context": {
-      "ref": "exp-gf-impianti",
-      "type": "experience"
+      "ref": "prj-shed",
+      "type": "project"
     },
     "id": "cap-gf-se-refactoring",
     "skills": [
@@ -442,8 +473,8 @@
   },
   {
     "context": {
-      "ref": "exp-gf-impianti",
-      "type": "experience"
+      "ref": "prj-shed",
+      "type": "project"
     },
     "id": "cap-gf-se-software-plc",
     "skills": [
@@ -458,8 +489,8 @@
   },
   {
     "context": {
-      "ref": "exp-gf-impianti",
-      "type": "experience"
+      "ref": "prj-shed",
+      "type": "project"
     },
     "id": "cap-gf-test-simulati",
     "skills": [
@@ -553,8 +584,8 @@
       "skl-knowledge-engineering-bi"
     ],
     "statement": {
-      "en": "Relevant course: Knowledge Engineering & Business Intelligence",
-      "it": "Esame rilevante: Knowledge Engineering & Business Intelligence"
+      "en": "Relevant course: Knowledge Engineering and Business Intelligence",
+      "it": "Esame rilevante: Knowledge Engineering and Business Intelligence"
     }
   },
   {
@@ -567,8 +598,8 @@
       "skl-machine-learning"
     ],
     "statement": {
-      "en": "Relevant course: Machine Learning",
-      "it": "Esame rilevante: Machine Learning"
+      "en": "Relevant course: Fundamentals of Machine Learning",
+      "it": "Esame rilevante: Fundamentals of Machine Learning"
     }
   },
   {
@@ -854,6 +885,20 @@
     "statement": {
       "en": "Communication with a Siemens S7-1500 PLC through snap7: binary encoding of variables, polling loop with watchdog, coded handshakes and reconnection",
       "it": "Comunicazione con un PLC Siemens S7-1500 tramite snap7: codifica binaria delle variabili, ciclo di lettura con watchdog, handshake a codici e riconnessione"
+    }
+  },
+  {
+    "context": {
+      "ref": "prj-shed",
+      "type": "project"
+    },
+    "id": "cap-shed-sottotitolo",
+    "skills": [
+      "skl-automated-testing"
+    ],
+    "statement": {
+      "en": "PC software for the automated testing of tracked dumpers",
+      "it": "Software PC per il collaudo automatizzato di dumper cingolati"
     }
   },
   {

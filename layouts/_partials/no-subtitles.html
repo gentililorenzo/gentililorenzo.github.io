@@ -1,0 +1,8 @@
+{{- /* Le capacità senza i sottotitoli dei progetti (D-117): un sottotitolo fa da titolo, non da punto. */ -}}
+{{- $subtitles := slice -}}
+{{- range $project, $cap := hugo.Data.site.project_subtitles }}{{ $subtitles = $subtitles | append $cap }}{{ end -}}
+{{- $out := slice -}}
+{{- range . -}}
+  {{- if not (in $subtitles .id) }}{{ $out = $out | append . }}{{ end -}}
+{{- end -}}
+{{- return $out -}}

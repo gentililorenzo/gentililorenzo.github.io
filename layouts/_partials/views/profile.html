@@ -1,5 +1,6 @@
 {{- /* Pagina di un profilo, come il CV master del profilo: ruolo cercato, sintesi, esperienze,
-     istruzione e progetti con le capacità scelte dal profilo (include). */ -}}
+     istruzione e progetti con le capacità scelte dal profilo (include). Nelle esperienze le
+     capacità sono divise per progetto sotto il sottotitolo, come nel CV (D-117). */ -}}
 {{- $lang := site.Language.Lang -}}
 {{- range where hugo.Data.profiles "id" .Params.profile }}
 {{- $profile := . }}
@@ -20,7 +21,17 @@
   {{- range where hugo.Data.experiences "id" .ref }}
   <h3>{{ index .role $lang }}</h3>
   {{- partial "experience-head.html" . }}
-  {{ partial "caps.html" (partial "capmaps.html" $item.capabilities) }}
+  {{- $caps := partial "capmaps.html" $item.capabilities }}
+  {{- if eq $key "experience" }}
+  {{- range partial "project-groups.html" (dict "caps" $caps "variants" false) }}
+  {{- with .title }}
+  <h4>{{ . }}</h4>
+  {{- end }}
+  {{ partial "caps.html" .caps }}
+  {{- end }}
+  {{- else }}
+  {{ partial "caps.html" (partial "no-subtitles.html" $caps) }}
+  {{- end }}
   {{- end }}
   {{- end }}
 </section>
