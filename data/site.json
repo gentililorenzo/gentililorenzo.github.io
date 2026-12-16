@@ -3,6 +3,34 @@
     "en": "Developed with Claude Code; I reviewed or tested every change",
     "it": "Sviluppo con Claude Code; ogni modifica rivista o provata"
   },
+  "capability_roles": {
+    "cap-lm-ai-sintesi-tesi": "thesis",
+    "cap-lm-curriculum": "meta",
+    "cap-lm-ds-sintesi-tesi": "thesis",
+    "cap-lm-esame-big-data-management": "course",
+    "cap-lm-esame-distributed-systems": "course",
+    "cap-lm-esame-knowledge-engineering-bi": "course",
+    "cap-lm-esame-machine-learning": "course",
+    "cap-lm-esame-process-mining": "course",
+    "cap-lm-laurea": "title",
+    "cap-lm-voto": "meta",
+    "cap-lt-esame-calcolo-probabilita-statistica": "course",
+    "cap-lt-laurea": "title",
+    "cap-skill-c": "tag",
+    "cap-skill-django": "tag",
+    "cap-skill-java": "tag",
+    "cap-skill-postgresql": "tag",
+    "cap-skill-sql": "tag",
+    "cap-tesi-assistente-ai": "thesis",
+    "cap-tesi-assistente-conversazionale": "thesis",
+    "cap-tesi-indicizzazione-kb": "thesis",
+    "cap-tesi-llm-proteggere": "thesis",
+    "cap-tesi-llm-protetti": "thesis",
+    "cap-tesi-parsing": "thesis",
+    "cap-tesi-pipeline-efrag": "thesis",
+    "cap-tesi-prompt": "thesis",
+    "cap-tesi-streamlit": "thesis"
+  },
   "contacts": [
     {
       "kind": "linkedin",
@@ -15,7 +43,7 @@
       "url": "https://github.com/gentililorenzo"
     }
   ],
-  "export_version": "1.3.0",
+  "export_version": "1.4.0",
   "heading": "Lorenzo Gentili - IT",
   "languages": [
     "en",
@@ -99,16 +127,20 @@
     "en": {
       "back_home": "Back to the home page",
       "contacts": "Contact",
+      "courses": "Relevant courses",
       "education": "Education",
       "experience": "Experience",
       "home": "Home",
+      "home_intro": "Choose a profile to see experience, projects and education from that role's point of view.",
       "lang_en": "English",
       "lang_it": "Italiano",
       "language_switch": "Language",
       "nav_label": "Main menu",
       "not_found_text": "The page you are looking for does not exist.",
       "not_found_title": "Page not found",
+      "profile": "Profile",
       "profiles": "Profiles",
+      "project_details": "All project points",
       "projects": "Projects",
       "related_experience": "Experience",
       "skills": "Skills",
@@ -116,21 +148,28 @@
       "source_code": "Source code",
       "target_role": "Role sought",
       "theme_dark": "Dark mode",
-      "theme_light": "Light mode"
+      "theme_light": "Light mode",
+      "thesis": "Thesis",
+      "view_profile": "View profile",
+      "view_project": "View project"
     },
     "it": {
       "back_home": "Torna alla pagina iniziale",
       "contacts": "Contatti",
+      "courses": "Esami rilevanti",
       "education": "Istruzione",
       "experience": "Esperienze",
       "home": "Home",
+      "home_intro": "Scegli un profilo per vedere esperienze, progetti e istruzione dal punto di vista di quel ruolo.",
       "lang_en": "English",
       "lang_it": "Italiano",
       "language_switch": "Lingua",
       "nav_label": "Menu principale",
       "not_found_text": "La pagina cercata non esiste.",
       "not_found_title": "Pagina non trovata",
+      "profile": "Profilo",
       "profiles": "Profili",
+      "project_details": "Tutti i punti del progetto",
       "projects": "Progetti",
       "related_experience": "Esperienza",
       "skills": "Competenze",
@@ -138,7 +177,10 @@
       "source_code": "Codice sorgente",
       "target_role": "Ruolo cercato",
       "theme_dark": "Tema scuro",
-      "theme_light": "Tema chiaro"
+      "theme_light": "Tema chiaro",
+      "thesis": "Tesi",
+      "view_profile": "Vedi il profilo",
+      "view_project": "Vedi il progetto"
     }
   }
 }

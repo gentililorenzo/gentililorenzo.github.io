@@ -1,4 +1,5 @@
-{{- /* Competenze senza contesto (D-99, punto 15), raggruppate per categoria della prima skill. */ -}}
+{{- /* Competenze senza contesto (D-99, punto 15), come etichette raggruppate per categoria della
+     prima skill. */ -}}
 {{- $lang := site.Language.Lang -}}
 {{- $labels := hugo.Data.site.skill_categories -}}
 {{- $groups := dict -}}
@@ -11,11 +12,15 @@
 {{- $sections := slice -}}
 {{- range $code, $caps := $groups -}}
   {{- $label := index (index $labels $code | default dict) $lang | default $code -}}
-  {{- $sections = $sections | append (dict "label" $label "caps" $caps) -}}
-{{- end -}}
+  {{- $texts := slice -}}
+  {{- range $caps }}{{ with index .statement $lang }}{{ $texts = $texts | append . }}{{ end }}{{ end -}}
+  {{- with $texts }}{{ $sections = $sections | append (dict "label" $label "texts" .) }}{{ end -}}
+{{- end }}
+<div class="grid">
 {{- range sort $sections "label" }}
 <section class="entry">
   <h2>{{ .label }}</h2>
-  {{ partial "caps.html" .caps }}
+  {{ partial "chips.html" .texts }}
 </section>
-{{- end -}}
+{{- end }}
+</div>

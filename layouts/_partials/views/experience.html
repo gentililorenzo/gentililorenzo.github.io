@@ -9,7 +9,6 @@
 <section class="entry" aria-labelledby="{{ .id }}">
   <h2 id="{{ .id }}">{{ index .role $lang }}</h2>
   {{- partial "experience-head.html" . }}
-  {{- partial "project-links.html" . }}
   {{- $caps := slice }}
   {{- if hugo.Data.profiles }}
     {{- range hugo.Data.profiles }}
@@ -23,11 +22,6 @@
       {{- range where hugo.Data.capabilities "context.ref" .id }}{{ $caps = $caps | append . }}{{ end }}
     {{- end }}
   {{- end }}
-  {{- range partial "project-groups.html" (dict "caps" $caps "variants" true) }}
-  {{- with .title }}
-  <h3>{{ . }}</h3>
-  {{- end }}
-  {{ partial "caps.html" .caps }}
-  {{- end }}
+  {{ partial "groups.html" (dict "caps" $caps "variants" true "level" 3) }}
 </section>
 {{- end -}}

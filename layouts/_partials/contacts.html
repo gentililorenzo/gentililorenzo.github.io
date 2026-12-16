@@ -1,4 +1,5 @@
-<ul class="contacts">
+{{- /* Contatti di config/site.yaml; argomento: la classe dell'elenco ("contacts" o "buttons"). */ -}}
+<ul class="{{ . }}">
 {{- range hugo.Data.site.contacts }}
   <li><a href="{{ .url }}" rel="me noopener">{{ .label }}</a></li>
 {{- end }}

@@ -1,0 +1,16 @@
+{{- /* Un riquadro per progetto, con il collegamento alla pagina Progetti e l'esperienza. */ -}}
+{{- $lang := site.Language.Lang -}}
+{{- with site.GetPage "/projects" }}{{ $page := . }}
+<ul class="cards">
+{{- range $ }}
+  {{- $project := . }}
+  <li class="card">
+    <h3><a href="{{ $page.RelPermalink }}#{{ .id }}">{{ index .name $lang }}</a></h3>
+    {{- with .experience }}{{ range where hugo.Data.experiences "id" . }}
+    <p>{{ with .organization.name }}{{ . }}{{ else }}{{ index .role $lang }}{{ end }}</p>
+    {{- end }}{{ end }}
+    <p class="more" aria-hidden="true">{{ partial "t.html" "view_project" }} →</p>
+  </li>
+{{- end }}
+</ul>
+{{- end -}}

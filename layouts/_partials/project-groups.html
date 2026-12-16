@@ -4,7 +4,7 @@
      della pagina non si ripete. Argomento: dict con "caps" e "variants"; con "variants" vero, nel
      gruppo una capacità va subito dopo la prima con cui condivide almeno il 60% delle skill, così
      le varianti di uno stesso punto scritte per profili diversi stanno una accanto all'altra.
-     Restituisce una lista di dict con "title" e "caps". */ -}}
+     Restituisce una lista di dict con "title", "caps" e "ref" (l'ID del progetto, vuoto senza). */ -}}
 {{- $lang := site.Language.Lang -}}
 {{- $none := "-" -}}
 {{- $keys := slice -}}
@@ -56,6 +56,6 @@
     {{- $caps = slice -}}
     {{- range $clusters }}{{ range .members }}{{ $caps = $caps | append . }}{{ end }}{{ end -}}
   {{- end -}}
-  {{- $out = $out | append (dict "title" $title "caps" $caps) -}}
+  {{- $out = $out | append (dict "title" $title "caps" $caps "ref" (cond (eq $key $none) "" $key)) -}}
 {{- end -}}
 {{- return $out -}}

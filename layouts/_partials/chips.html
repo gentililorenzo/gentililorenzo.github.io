@@ -1,0 +1,8 @@
+{{- /* Testi brevi come etichette. */ -}}
+{{- with . }}
+<ul class="chips">
+{{- range . }}
+  <li>{{ . }}</li>
+{{- end }}
+</ul>
+{{- end -}}
