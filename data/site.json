@@ -31,6 +31,17 @@
     "cap-tesi-prompt": "thesis",
     "cap-tesi-streamlit": "thesis"
   },
+  "capability_variants": {
+    "cap-gf-ai-refactoring": "cap-gf-ds-refactoring-test",
+    "cap-gf-ds-classificatore": "cap-gf-ai-classificatore",
+    "cap-gf-ds-sostituzione": "cap-gf-se-software-plc",
+    "cap-gf-se-acquisizione": "cap-gf-ds-acquisizione",
+    "cap-gf-se-backend-interfaccia": "cap-gf-ai-interfaccia",
+    "cap-gf-se-classificatore": "cap-gf-ai-classificatore",
+    "cap-gf-se-refactoring": "cap-gf-ds-refactoring-test",
+    "cap-gf-test-simulati": "cap-gf-ds-refactoring-test",
+    "cap-skill-llm-ollama": "cap-skill-llm"
+  },
   "contacts": [
     {
       "kind": "linkedin",

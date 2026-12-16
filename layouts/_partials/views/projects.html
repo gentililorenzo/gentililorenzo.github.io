@@ -1,5 +1,6 @@
 {{- /* Progetti pubblici: esperienza, descrizione, skill come etichette, codice sorgente e, in un
-     blocco da aprire, i punti con contesto il progetto (senza il sottotitolo, D-117). */ -}}
+     blocco da aprire, i punti con contesto il progetto, ognuno in una sola versione (D-118),
+     senza il sottotitolo (D-117). */ -}}
 {{- $lang := site.Language.Lang -}}
 {{- range hugo.Data.projects }}
 <section class="entry" aria-labelledby="{{ .id }}">
@@ -15,7 +16,7 @@
   <p class="description">{{ . }}</p>
   {{- end }}
   {{- $tags := slice }}{{ $points := slice }}
-  {{- range partial "no-subtitles.html" (where hugo.Data.capabilities "context.ref" .id) }}
+  {{- range partial "no-subtitles.html" (partial "preferred.html" (where hugo.Data.capabilities "context.ref" .id)) }}
     {{- if eq (partial "role.html" .) "tag" }}{{ with index .statement $lang }}{{ $tags = $tags | append . }}{{ end }}
     {{- else if index .statement $lang }}{{ $points = $points | append . }}{{ end }}
   {{- end }}

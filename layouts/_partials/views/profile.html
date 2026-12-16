@@ -27,7 +27,7 @@
     {{- partial "experience-head.html" . }}
     {{- $caps := partial "capmaps.html" $item.capabilities }}
     {{- if eq $key "experience" }}
-    {{ partial "groups.html" (dict "caps" $caps "variants" false "level" 4) }}
+    {{ partial "groups.html" (dict "caps" $caps "level" 4) }}
     {{- else }}
     {{ partial "education-body.html" (dict "exp" . "caps" (partial "no-subtitles.html" $caps) "mode" "profile") }}
     {{- end }}

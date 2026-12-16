@@ -1,0 +1,11 @@
+{{- /* Una versione per punto (D-118): una capacità con una voce in capability_variants lascia il
+     posto alla sua versione preferita, più completa e con lo stesso contesto; ogni capacità compare
+     una volta sola, dove compare la prima volta. Per le pagine che uniscono i punti dei profili. */ -}}
+{{- $map := hugo.Data.site.capability_variants | default dict -}}
+{{- $out := slice }}{{ $ids := slice -}}
+{{- range . -}}
+  {{- $cap := . -}}
+  {{- with index $map .id }}{{ range first 1 (where hugo.Data.capabilities "id" .) }}{{ $cap = . }}{{ end }}{{ end -}}
+  {{- if not (in $ids $cap.id) }}{{ $out = $out | append $cap }}{{ $ids = $ids | append $cap.id }}{{ end -}}
+{{- end -}}
+{{- return $out -}}

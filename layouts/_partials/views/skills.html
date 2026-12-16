@@ -1,9 +1,9 @@
 {{- /* Competenze senza contesto (D-99, punto 15), come etichette raggruppate per categoria della
-     prima skill. */ -}}
+     prima skill, ognuna in una sola versione (D-118). */ -}}
 {{- $lang := site.Language.Lang -}}
 {{- $labels := hugo.Data.site.skill_categories -}}
 {{- $groups := dict -}}
-{{- range where hugo.Data.capabilities "context.ref" "eq" nil -}}
+{{- range partial "preferred.html" (where hugo.Data.capabilities "context.ref" "eq" nil) -}}
   {{- $category := "altro" -}}
   {{- with .skills }}{{ range first 1 (where hugo.Data.skills "id" (index . 0)) }}{{ $category = .category }}{{ end }}{{ end -}}
   {{- $list := index $groups $category | default slice -}}
