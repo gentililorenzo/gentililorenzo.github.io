@@ -1,7 +1,7 @@
 {{- /* Esperienze di lavoro e tirocini, per progetto (D-117): sotto ogni progetto un elenco unico con
-     le capacità che i profili scelgono per l'esperienza, le frasi identiche una volta sola e le
-     varianti dello stesso punto una accanto all'altra. Senza profili pubblicati, le capacità con
-     contesto l'esperienza o un suo progetto. */ -}}
+     le capacità che i profili scelgono per l'esperienza, ogni punto in una sola versione, la più
+     completa (D-118), e le frasi identiche una volta sola. Senza profili pubblicati, le capacità
+     con contesto l'esperienza o un suo progetto. */ -}}
 {{- $lang := site.Language.Lang -}}
 {{- $experiences := sort (where hugo.Data.experiences "kind" "in" (slice "work" "internship")) "kind" "desc" -}}
 {{- range $experiences }}
@@ -9,7 +9,6 @@
 <section class="entry" aria-labelledby="{{ .id }}">
   <h2 id="{{ .id }}">{{ index .role $lang }}</h2>
   {{- partial "experience-head.html" . }}
-  {{- partial "project-links.html" . }}
   {{- $caps := slice }}
   {{- if hugo.Data.profiles }}
     {{- range hugo.Data.profiles }}
@@ -23,11 +22,6 @@
       {{- range where hugo.Data.capabilities "context.ref" .id }}{{ $caps = $caps | append . }}{{ end }}
     {{- end }}
   {{- end }}
-  {{- range partial "project-groups.html" (dict "caps" $caps "variants" true) }}
-  {{- with .title }}
-  <h3>{{ . }}</h3>
-  {{- end }}
-  {{ partial "caps.html" .caps }}
-  {{- end }}
+  {{ partial "groups.html" (dict "caps" (partial "preferred.html" $caps) "level" 3) }}
 </section>
 {{- end -}}

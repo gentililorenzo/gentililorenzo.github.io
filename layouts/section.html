@@ -1,5 +1,7 @@
 {{ define "title" }}{{ partial "t.html" .Params.view }} · {{ hugo.Data.site.heading }}{{ end }}
 {{ define "main" }}
-<h1>{{ partial "t.html" .Params.view }}</h1>
+<div class="page-head">
+  <h1>{{ partial "t.html" .Params.view }}</h1>
+</div>
 {{ partial (printf "views/%s.html" .Params.view) . }}
 {{ end }}

@@ -1,0 +1,48 @@
+{{- /* Corpo di un titolo di studio: i dati brevi in una riga, la tesi, gli esami rilevanti e le skill
+     come etichette, poi gli altri punti; i ruoli vengono da role.html. Argomento: dict con "exp"
+     (il titolo), "caps" e "mode": "section" nella pagina Istruzione, dove la tesi è il progetto
+     collegato al titolo con la sua descrizione; "profile" nella pagina di un profilo, dove la tesi
+     è l'elenco dei punti scelti dal profilo. */ -}}
+{{- $lang := site.Language.Lang -}}
+{{- $meta := slice }}{{ $courses := slice }}{{ $tags := slice }}{{ $thesis := slice }}{{ $other := slice -}}
+{{- range .caps -}}
+  {{- $text := index .statement $lang -}}
+  {{- if $text -}}
+    {{- $role := partial "role.html" . -}}
+    {{- if eq $role "meta" }}{{ $meta = $meta | append $text -}}
+    {{- else if eq $role "course" }}{{ $courses = $courses | append (replaceRE `^[^:]+:\s*` "" $text 1) -}}
+    {{- else if eq $role "tag" }}{{ $tags = $tags | append $text -}}
+    {{- else if eq $role "thesis" }}{{ $thesis = $thesis | append . -}}
+    {{- else if ne $role "title" }}{{ $other = $other | append . -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- with $meta }}
+<p class="meta">{{ delimit . " · " }}</p>
+{{- end }}
+{{- $projects := where hugo.Data.projects "experience" .exp.id -}}
+{{- $page := site.GetPage "/projects" -}}
+{{- if and (eq .mode "section") $projects $page }}
+  {{- range $projects }}
+<div class="thesis">
+  <h3><a href="{{ $page.RelPermalink }}#{{ .id }}">{{ index .name $lang }}</a></h3>
+  {{- with index .description_public $lang }}
+  <p>{{ . }}</p>
+  {{- end }}
+</div>
+  {{- end }}
+{{- else if $thesis }}
+<p class="label">{{ partial "t.html" "thesis" }}</p>
+{{ partial "caps.html" $thesis }}
+{{- end }}
+{{- with $courses }}
+<p class="label">{{ partial "t.html" "courses" }}</p>
+{{ partial "chips.html" . }}
+{{- end }}
+{{- with $tags }}
+<p class="label">{{ partial "t.html" "skills" }}</p>
+{{ partial "chips.html" . }}
+{{- end }}
+{{- with $other }}
+{{ partial "caps.html" . }}
+{{- end -}}

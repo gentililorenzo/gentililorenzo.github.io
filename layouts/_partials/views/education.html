@@ -1,10 +1,15 @@
-{{- /* Titoli di studio, con le capacità che hanno come contesto il titolo. */ -}}
+{{- /* Titoli di studio: dati brevi, tesi (il progetto collegato), esami rilevanti e skill come
+     etichette, dalle capacità che hanno come contesto il titolo: prima nell'ordine dell'elenco del
+     titolo, come nei CV, poi le altre. */ -}}
 {{- $lang := site.Language.Lang -}}
 {{- range sort (where hugo.Data.experiences "kind" "education") "id" }}
 <section class="entry" aria-labelledby="{{ .id }}">
   <h2 id="{{ .id }}">{{ index .role $lang }}</h2>
   {{- partial "experience-head.html" . }}
-  {{- partial "project-links.html" . }}
-  {{ partial "caps.html" (where hugo.Data.capabilities "context.ref" .id) }}
+  {{- $exp := . }}
+  {{- $caps := slice }}{{ $ids := slice }}
+  {{- range partial "capmaps.html" .capabilities }}{{ if eq .context.ref $exp.id }}{{ $caps = $caps | append . }}{{ $ids = $ids | append .id }}{{ end }}{{ end }}
+  {{- range where hugo.Data.capabilities "context.ref" .id }}{{ if not (in $ids .id) }}{{ $caps = $caps | append . }}{{ end }}{{ end }}
+  {{ partial "education-body.html" (dict "exp" . "caps" $caps "mode" "section") }}
 </section>
 {{- end -}}

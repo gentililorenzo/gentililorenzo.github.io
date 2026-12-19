@@ -1,14 +1,20 @@
-{{- /* Un riquadro per profilo: titolo con il collegamento alla sua pagina e ruolo cercato. */ -}}
+{{- /* Un riquadro per profilo: ruolo, ambito (la parte del titolo dopo " · "), ruolo cercato e
+     collegamento alla sua pagina. */ -}}
 {{- $lang := site.Language.Lang -}}
 <ul class="cards">
 {{- range . }}
   {{- $profile := . -}}
   {{- with site.GetPage (printf "/profiles/%s" (strings.TrimPrefix "prf-" .id)) }}
+  {{- $parts := split .Title " · " }}
   <li class="card">
-    <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+    <h3><a href="{{ .RelPermalink }}">{{ index $parts 0 }}</a></h3>
+    {{- if gt (len $parts) 1 }}
+    <p class="focus">{{ delimit (after 1 $parts) " · " }}</p>
+    {{- end }}
     {{- range $profile.target_roles }}{{ with index . $lang }}
     <p>{{ . }}</p>
     {{- end }}{{ end }}
+    <p class="more" aria-hidden="true">{{ partial "t.html" "view_profile" }} →</p>
   </li>
   {{- end }}
 {{- end }}

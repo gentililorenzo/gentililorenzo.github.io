@@ -1,0 +1,5 @@
+{{- /* Ruolo di una capacità sul sito, da capability_roles di config/site.yaml: "title" (ripete il
+     nome del titolo di studio, non si mostra), "meta" (dato breve del titolo, nella riga sotto il
+     nome), "course" (esame rilevante, come etichetta con il solo nome dell'esame), "tag" (una
+     skill, come etichetta), "thesis" (punto della tesi). Senza ruolo: "" (un punto dell'elenco). */ -}}
+{{- return (index (hugo.Data.site.capability_roles | default dict) .id | default "") -}}

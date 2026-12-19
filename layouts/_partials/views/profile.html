@@ -4,51 +4,50 @@
 {{- $lang := site.Language.Lang -}}
 {{- range where hugo.Data.profiles "id" .Params.profile }}
 {{- $profile := . }}
-<h1>{{ index .title $lang }}</h1>
-{{- range .target_roles }}{{ with index . $lang }}
-<p class="target"><strong>{{ partial "t.html" "target_role" }}:</strong> {{ . }}</p>
-{{- end }}{{ end }}
-{{- with index .summary $lang }}
-<p class="summary">{{ . }}</p>
-{{- end }}
+<div class="page-head">
+  <p class="eyebrow">{{ partial "t.html" "profile" }}</p>
+  <h1>{{ index .title $lang }}</h1>
+  {{- with index .summary $lang }}
+  <p class="lead">{{ . }}</p>
+  {{- end }}
+  {{- range .target_roles }}{{ with index . $lang }}
+  <p class="callout"><strong>{{ partial "t.html" "target_role" }}</strong> {{ . }}</p>
+  {{- end }}{{ end }}
+</div>
 {{- range slice "experience" "education" }}
 {{- $key := . }}
 {{- with cond (eq $key "experience") $profile.include.experiences $profile.include.education }}
-<section aria-labelledby="{{ $key }}">
+<section class="section" aria-labelledby="{{ $key }}">
   <h2 id="{{ $key }}">{{ partial "t.html" $key }}</h2>
   {{- range . }}
   {{- $item := . }}
   {{- range where hugo.Data.experiences "id" .ref }}
-  <h3>{{ index .role $lang }}</h3>
-  {{- partial "experience-head.html" . }}
-  {{- $caps := partial "capmaps.html" $item.capabilities }}
-  {{- if eq $key "experience" }}
-  {{- range partial "project-groups.html" (dict "caps" $caps "variants" false) }}
-  {{- with .title }}
-  <h4>{{ . }}</h4>
-  {{- end }}
-  {{ partial "caps.html" .caps }}
-  {{- end }}
-  {{- else }}
-  {{ partial "caps.html" (partial "no-subtitles.html" $caps) }}
-  {{- end }}
+  <article class="entry">
+    <h3>{{ index .role $lang }}</h3>
+    {{- partial "experience-head.html" . }}
+    {{- $caps := partial "capmaps.html" $item.capabilities }}
+    {{- if eq $key "experience" }}
+    {{ partial "groups.html" (dict "caps" $caps "level" 4) }}
+    {{- else }}
+    {{ partial "education-body.html" (dict "exp" . "caps" (partial "no-subtitles.html" $caps) "mode" "profile") }}
+    {{- end }}
+  </article>
   {{- end }}
   {{- end }}
 </section>
 {{- end }}
 {{- end }}
 {{- with .include.projects }}
-{{- $page := site.GetPage "/projects" }}
-<section aria-labelledby="projects">
+{{- $projects := slice }}
+{{- range . }}{{ range where hugo.Data.projects "id" . }}{{ $projects = $projects | append . }}{{ end }}{{ end }}
+{{- with $projects }}
+<section class="section" aria-labelledby="projects">
   <h2 id="projects">{{ partial "t.html" "projects" }}</h2>
-  <ul class="caps">
-  {{- range . }}{{ range where hugo.Data.projects "id" . }}
-    <li><a href="{{ $page.RelPermalink }}#{{ .id }}">{{ index .name $lang }}</a></li>
-  {{- end }}{{ end }}
-  </ul>
+  {{ partial "project-cards.html" . }}
 </section>
 {{- end }}
+{{- end }}
 {{- with site.GetPage "/skills" }}
-<p class="related"><a href="{{ .RelPermalink }}">{{ partial "t.html" "skills" }}</a></p>
+<p class="actions"><a class="button" href="{{ .RelPermalink }}">{{ partial "t.html" "skills" }} →</a></p>
 {{- end }}
 {{- end -}}

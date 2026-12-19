@@ -1,0 +1,20 @@
+{{- /* Capacità di un'esperienza divise per progetto (project-groups.html): il titolo di ogni
+     gruppo porta alla pagina Progetti. Argomento: dict con "caps" e "level" (3 o 4). */ -}}
+{{- $level := .level -}}
+{{- $projects := site.GetPage "/projects" -}}
+{{- range partial "project-groups.html" .caps }}
+{{- if .title }}
+<div class="group">
+  {{- $title := .title }}
+  {{- $href := "" }}{{ if and .ref $projects }}{{ $href = printf "%s#%s" $projects.RelPermalink .ref }}{{ end }}
+  {{- if eq $level 4 }}
+  <h4>{{ with $href }}<a href="{{ . }}">{{ $title }}</a>{{ else }}{{ $title }}{{ end }}</h4>
+  {{- else }}
+  <h3>{{ with $href }}<a href="{{ . }}">{{ $title }}</a>{{ else }}{{ $title }}{{ end }}</h3>
+  {{- end }}
+  {{ partial "caps.html" .caps }}
+</div>
+{{- else }}
+{{ partial "caps.html" .caps }}
+{{- end }}
+{{- end -}}
